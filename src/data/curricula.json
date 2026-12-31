@@ -1,0 +1,2567 @@
+[
+  {
+    "id": "btech-2026",
+    "programme": "B.Tech",
+    "label": "2026 batch",
+    "title": "B.Tech in Artificial Intelligence (2026)",
+    "semesters": [
+      {
+        "year": 1,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "MA1110",
+            "name": "Calculus I",
+            "credits": 1
+          },
+          {
+            "code": "MA1220",
+            "name": "Calculus II",
+            "credits": 1
+          },
+          {
+            "name": "Science Basket (See below)",
+            "credits": 2
+          },
+          {
+            "code": "ID1063",
+            "name": "Programming",
+            "credits": 3
+          },
+          {
+            "code": "AI1000",
+            "name": "Matrix Theory",
+            "credits": 3
+          },
+          {
+            "code": "CS1010",
+            "name": "Discrete Math for Computer Science",
+            "credits": 3
+          },
+          {
+            "code": "BT1010",
+            "name": "Introduction to Life Sciences",
+            "credits": 1
+          },
+          {
+            "code": "LA1760",
+            "name": "Communication Skills",
+            "credits": 2
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 1,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "MA1150",
+            "name": "Differential Equations",
+            "credits": 1
+          },
+          {
+            "code": "MA1230",
+            "name": "Series of Functions",
+            "credits": 1
+          },
+          {
+            "code": "AI1020",
+            "name": "Intro to AI",
+            "credits": 3
+          },
+          {
+            "code": "AI1110",
+            "name": "Probability and Random Variables",
+            "credits": 3
+          },
+          {
+            "code": "AI1233",
+            "name": "Optimization - I",
+            "credits": 3
+          },
+          {
+            "code": "AI1013",
+            "name": "Programming for AI",
+            "credits": 2
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 2
+          }
+        ],
+        "total": 15
+      },
+      {
+        "year": 2,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "ID2230",
+            "name": "Data Structures & Applications",
+            "credits": 3
+          },
+          {
+            "code": "MA2150",
+            "name": "Introduction to Metric Spaces",
+            "credits": 1
+          },
+          {
+            "code": "MA3060",
+            "name": "Numerical Analysis",
+            "credits": 3
+          },
+          {
+            "code": "AI2000",
+            "name": "Foundations of ML",
+            "credits": 3
+          },
+          {
+            "code": "CS3550",
+            "name": "DBMS - I",
+            "credits": 1
+          },
+          {
+            "name": "Science Basket (See below)",
+            "credits": 2
+          },
+          {
+            "code": "EE1206",
+            "name": "Linear Systems and Signal Processing",
+            "credits": 3
+          },
+          {
+            "code": "AI2200",
+            "name": "Concentration Inequalities",
+            "credits": 1
+          }
+        ],
+        "total": 17
+      },
+      {
+        "year": 2,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "CS2443",
+            "name": "Algorithms",
+            "credits": 3
+          },
+          {
+            "code": "AI2100",
+            "name": "Deep Learning",
+            "credits": 3
+          },
+          {
+            "code": "EE2101",
+            "name": "Control Systems",
+            "credits": 3
+          },
+          {
+            "code": "AI2113",
+            "name": "Optimization - II",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Electives",
+            "credits": 1
+          },
+          {
+            "code": "AI3013",
+            "name": "AI for Humanity",
+            "credits": 3
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 3,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "AI3000",
+            "name": "Reinforcement Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI4000",
+            "name": "Robotics",
+            "credits": 3
+          },
+          {
+            "code": "AI3005",
+            "name": "AI Project",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Electives",
+            "credits": 1
+          },
+          {
+            "name": "AI Elective (See Baskets below)",
+            "credits": 3
+          },
+          {
+            "name": "Free Electives",
+            "credits": 3
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 3,
+        "term": "Even",
+        "courses": [
+          {
+            "name": "Free Electives",
+            "credits": 3
+          },
+          {
+            "code": "AI3703",
+            "name": "Natural Language Processing",
+            "credits": 3
+          },
+          {
+            "code": "AI3603",
+            "name": "Computer Vision",
+            "credits": 3
+          },
+          {
+            "code": "MA2570",
+            "name": "Applied Statistics",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 1
+          },
+          {
+            "name": "AI Elective",
+            "credits": 3
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 4,
+        "term": "Odd",
+        "courses": [
+          {
+            "name": "AI Electives (see baskets)",
+            "credits": 9
+          },
+          {
+            "name": "Internship*"
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 1
+          },
+          {
+            "name": "Free Elective",
+            "credits": 6
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 4,
+        "term": "Even",
+        "courses": [
+          {
+            "name": "AI Electives (see baskets)",
+            "credits": 15
+          },
+          {
+            "code": "LAxxxx",
+            "name": "Ethics and Values",
+            "credits": 1
+          }
+        ],
+        "total": 16
+      }
+    ],
+    "notes": [
+      "* Internship: 6 credits can be credited from internship.",
+      "Out of 27 department electives, 15 must be from the baskets (as specified below). The remaining 12 credits can be any of the remaining basket courses.",
+      "Six credits of Department Electives in the seventh semester can optionally be converted to a semester-long internship in the seventh semester. The onus is on the student to distribute/complete the remaining 9 credits in the eighth semester.",
+      "Electives not in the baskets below can be considered in a given basket with the approval of faculty advisor (e.g. a new AI elective offered by a new faculty).",
+      "Mini-project courses AI 3015, AI 4005, AI 4015 can be taken as followup to AI3005 in Sem 6,7,8 respectively as department electives.",
+      "* Science Basket courses marked with an asterisk are subject to approval of the parent department."
+    ],
+    "creditSummary": {
+      "rows": [
+        {
+          "category": "Free Elective",
+          "credits": 12,
+          "percentage": "9.38%"
+        },
+        {
+          "category": "Basic Science",
+          "credits": 16,
+          "percentage": "12.50%"
+        },
+        {
+          "category": "Basic Engineering Skills",
+          "credits": 16,
+          "percentage": "12.50%"
+        },
+        {
+          "category": "Department Elective",
+          "credits": 30,
+          "percentage": "23.44%"
+        },
+        {
+          "category": "Department Core",
+          "credits": 45,
+          "percentage": "35.16%"
+        },
+        {
+          "category": "LA/CA",
+          "credits": 9,
+          "percentage": "7.03%"
+        }
+      ],
+      "total": 128
+    },
+    "lists": [
+      {
+        "title": "Science Basket",
+        "courses": [
+          {
+            "code": "EP1108",
+            "name": "Modern Physics"
+          },
+          {
+            "code": "CY1010",
+            "name": "Environmental Chemistry"
+          },
+          {
+            "code": "MA2130",
+            "name": "Complex Variables"
+          },
+          {
+            "code": "MA2120",
+            "name": "Transform Techniques"
+          },
+          {
+            "code": "MA2150",
+            "name": "Introduction to Metric Spaces*"
+          },
+          {
+            "code": "EP2200",
+            "name": "Thermodynamics*"
+          },
+          {
+            "code": "EP2108",
+            "name": "Special Relativity*"
+          },
+          {
+            "code": "EP2228",
+            "name": "Fluid Dynamics*"
+          },
+          {
+            "code": "EP2100",
+            "name": "Classical Mechanics*"
+          },
+          {
+            "code": "CC1010",
+            "name": "Introduction to Climate change*"
+          },
+          {
+            "code": "MA1240",
+            "name": "Combinatorics*"
+          },
+          {
+            "code": "MA2140",
+            "name": "Introduction to Statistics*"
+          },
+          {
+            "code": "MA2510",
+            "name": "Linear Programming*"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "btech-2025",
+    "programme": "B.Tech",
+    "label": "2025 batch",
+    "title": "B.Tech in Artificial Intelligence (2025)",
+    "semesters": [
+      {
+        "year": 1,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "MA1110",
+            "name": "Calculus I",
+            "credits": 1
+          },
+          {
+            "code": "MA1220",
+            "name": "Calculus II",
+            "credits": 1
+          },
+          {
+            "name": "Science Basket (See below)",
+            "credits": 2
+          },
+          {
+            "code": "ID1063",
+            "name": "Programming",
+            "credits": 3
+          },
+          {
+            "code": "AI1000",
+            "name": "Matrix Theory",
+            "credits": 3
+          },
+          {
+            "code": "CS1010",
+            "name": "Discrete Math for Computer Science",
+            "credits": 3
+          },
+          {
+            "code": "AI1001",
+            "name": "Intro to Modern AI",
+            "credits": 1
+          },
+          {
+            "code": "LA1760",
+            "name": "Communication Skills",
+            "credits": 2
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 1,
+        "term": "Even",
+        "courses": [
+          {
+            "name": "Science Basket (See basket)",
+            "credits": 1
+          },
+          {
+            "code": "MA1150",
+            "name": "Differential Equations",
+            "credits": 1
+          },
+          {
+            "code": "MA1230",
+            "name": "Series of Functions",
+            "credits": 1
+          },
+          {
+            "code": "AI1100",
+            "name": "Intro to Classical AI",
+            "credits": 1
+          },
+          {
+            "code": "AI1110",
+            "name": "Probability and Random Variables",
+            "credits": 3
+          },
+          {
+            "code": "EM3020",
+            "name": "Intro to Entrepreneurship",
+            "credits": 1
+          },
+          {
+            "code": "AI1233",
+            "name": "Optimization - I",
+            "credits": 3
+          },
+          {
+            "code": "AI1013",
+            "name": "Programming for AI",
+            "credits": 2
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 2
+          }
+        ],
+        "total": 15
+      },
+      {
+        "year": 2,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "ID2230",
+            "name": "Data Structures & Applications",
+            "credits": 3
+          },
+          {
+            "code": "MA2150",
+            "name": "Introduction to Metric Spaces",
+            "credits": 1
+          },
+          {
+            "code": "MA3060",
+            "name": "Numerical Analysis",
+            "credits": 3
+          },
+          {
+            "code": "AI2000",
+            "name": "Foundations of ML",
+            "credits": 3
+          },
+          {
+            "code": "CS3550",
+            "name": "DBMS - I",
+            "credits": 1
+          },
+          {
+            "code": "EE1206",
+            "name": "Linear Systems and Signal Processing",
+            "credits": 3
+          },
+          {
+            "code": "AI2200",
+            "name": "Concentration Inequalities",
+            "credits": 1
+          },
+          {
+            "name": "Science Basket (See below)",
+            "credits": 2
+          }
+        ],
+        "total": 17
+      },
+      {
+        "year": 2,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "CS2443",
+            "name": "Algorithms",
+            "credits": 3
+          },
+          {
+            "code": "AI2100",
+            "name": "Deep Learning",
+            "credits": 3
+          },
+          {
+            "code": "EE2101",
+            "name": "Control Systems",
+            "credits": 3
+          },
+          {
+            "code": "AI2113",
+            "name": "Optimization - II",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Electives",
+            "credits": 1
+          },
+          {
+            "code": "AI3013",
+            "name": "AI for Humanity",
+            "credits": 3
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 3,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "BT1010",
+            "name": "Intro to Life Sciences",
+            "credits": 1
+          },
+          {
+            "code": "AI3000",
+            "name": "Reinforcement Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI4000",
+            "name": "Robotics",
+            "credits": 3
+          },
+          {
+            "code": "AI3005",
+            "name": "AI Project",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Electives",
+            "credits": 1
+          },
+          {
+            "name": "AI Elective (See Baskets below)",
+            "credits": 3
+          },
+          {
+            "name": "Free Electives",
+            "credits": 3
+          }
+        ],
+        "total": 17
+      },
+      {
+        "year": 3,
+        "term": "Even",
+        "courses": [
+          {
+            "name": "Free Electives",
+            "credits": 3
+          },
+          {
+            "code": "AI3703",
+            "name": "Natural Language Processing",
+            "credits": 3
+          },
+          {
+            "code": "AI3603",
+            "name": "Computer Vision",
+            "credits": 3
+          },
+          {
+            "code": "MA2570",
+            "name": "Applied Statistics",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 1
+          },
+          {
+            "name": "AI Elective",
+            "credits": 3
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 4,
+        "term": "Odd",
+        "courses": [
+          {
+            "name": "AI Electives (see baskets)",
+            "credits": 9
+          },
+          {
+            "name": "Internship*"
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 1
+          },
+          {
+            "name": "Free Elective",
+            "credits": 6
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 4,
+        "term": "Even",
+        "courses": [
+          {
+            "name": "AI Electives (see baskets)",
+            "credits": 15
+          },
+          {
+            "code": "LAxxxx",
+            "name": "Ethics and Values",
+            "credits": 1
+          }
+        ],
+        "total": 16
+      }
+    ],
+    "notes": [
+      "* Internship: 6 credits can be credited from internship.",
+      "Out of 27 department electives, 15 must be from the baskets (as specified below). The remaining 12 credits can be any of the remaining basket courses.",
+      "Six credits of Department Electives in the seventh semester can optionally be converted to a semester-long internship in the seventh semester. The onus is on the student to distribute/complete the remaining 9 credits in the eighth semester.",
+      "Electives not in the baskets below can be considered in a given basket with the approval of faculty advisor (e.g. a new AI elective offered by a new faculty).",
+      "Mini-project courses AI 3015, AI 4005, AI 4015 can be taken as followup to AI3005 in Sem 6,7,8 respectively as department electives.",
+      "* Science Basket courses marked with an asterisk are subject to approval of the parent department."
+    ],
+    "creditSummary": {
+      "rows": [
+        {
+          "category": "Free Elective",
+          "credits": 12,
+          "percentage": "9.30%"
+        },
+        {
+          "category": "Basic Science",
+          "credits": 17,
+          "percentage": "13.18%"
+        },
+        {
+          "category": "Basic Engineering Skills",
+          "credits": 16,
+          "percentage": "12.40%"
+        },
+        {
+          "category": "Department Elective",
+          "credits": 30,
+          "percentage": "23.26%"
+        },
+        {
+          "category": "Department Core",
+          "credits": 44,
+          "percentage": "34.11%"
+        },
+        {
+          "category": "LA/CA",
+          "credits": 10,
+          "percentage": "7.75%"
+        }
+      ],
+      "total": 129
+    },
+    "lists": [
+      {
+        "title": "Science Basket",
+        "courses": [
+          {
+            "code": "EP1108",
+            "name": "Modern Physics"
+          },
+          {
+            "code": "CY1010",
+            "name": "Environmental Chemistry"
+          },
+          {
+            "code": "MA2130",
+            "name": "Complex Variables"
+          },
+          {
+            "code": "MA2120",
+            "name": "Transform Techniques"
+          },
+          {
+            "code": "MA2150",
+            "name": "Introduction to Metric Spaces*"
+          },
+          {
+            "code": "EP2200",
+            "name": "Thermodynamics*"
+          },
+          {
+            "code": "EP2108",
+            "name": "Special Relativity*"
+          },
+          {
+            "code": "EP2228",
+            "name": "Fluid Dynamics*"
+          },
+          {
+            "code": "EP2100",
+            "name": "Classical Mechanics*"
+          },
+          {
+            "code": "CC1010",
+            "name": "Introduction to Climate change*"
+          },
+          {
+            "code": "MA1240",
+            "name": "Combinatorics*"
+          },
+          {
+            "code": "MA2140",
+            "name": "Introduction to Statistics*"
+          },
+          {
+            "code": "MA2510",
+            "name": "Linear Programming*"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "btech-2024",
+    "programme": "B.Tech",
+    "label": "2024 batch",
+    "title": "B.Tech in Artificial Intelligence (2024)",
+    "semesters": [
+      {
+        "year": 1,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "MA1110",
+            "name": "Calculus I",
+            "credits": 1
+          },
+          {
+            "code": "MA1220",
+            "name": "Calculus II",
+            "credits": 1
+          },
+          {
+            "code": "EP1108",
+            "name": "Modern Physics",
+            "credits": 2
+          },
+          {
+            "code": "ID1063",
+            "name": "Programming",
+            "credits": 3
+          },
+          {
+            "code": "EE1030",
+            "name": "Matrix Theory",
+            "credits": 3
+          },
+          {
+            "code": "CS1010",
+            "name": "Discrete Math for Computer Science",
+            "credits": 3
+          },
+          {
+            "code": "AI1001",
+            "name": "Intro to Modern AI",
+            "credits": 1
+          },
+          {
+            "code": "LA1760",
+            "name": "Communication Skills",
+            "credits": 2
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 1,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "MA1130",
+            "name": "Vector Calculus",
+            "credits": 1
+          },
+          {
+            "code": "MA1150",
+            "name": "Differential Equations",
+            "credits": 1
+          },
+          {
+            "code": "MA1230",
+            "name": "Series of Functions",
+            "credits": 1
+          },
+          {
+            "code": "AI1100",
+            "name": "Intro to Classical AI",
+            "credits": 1
+          },
+          {
+            "code": "AI1110",
+            "name": "Probability and Random Variables",
+            "credits": 3
+          },
+          {
+            "code": "EM3020",
+            "name": "Intro to Entrepreneurship",
+            "credits": 1
+          },
+          {
+            "code": "AI1233",
+            "name": "Optimization - I",
+            "credits": 3
+          },
+          {
+            "code": "AI1013",
+            "name": "Programming for AI",
+            "credits": 2
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 2
+          }
+        ],
+        "total": 15
+      },
+      {
+        "year": 2,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "ID2230",
+            "name": "Data Structures & Applications",
+            "credits": 3
+          },
+          {
+            "code": "MA2150",
+            "name": "Introduction to Metric Spaces",
+            "credits": 1
+          },
+          {
+            "code": "MA3060",
+            "name": "Numerical Analysis",
+            "credits": 3
+          },
+          {
+            "code": "AI2000",
+            "name": "Foundations of ML",
+            "credits": 3
+          },
+          {
+            "code": "CS3550",
+            "name": "DBMS - I",
+            "credits": 1
+          },
+          {
+            "code": "EE1206",
+            "name": "Linear Systems and Signal Processing",
+            "credits": 3
+          },
+          {
+            "code": "AI2200",
+            "name": "Concentration Inequalities",
+            "credits": 1
+          },
+          {
+            "code": "CY1010",
+            "name": "Environmental Chemistry",
+            "credits": 2
+          }
+        ],
+        "total": 17
+      },
+      {
+        "year": 2,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "CS2443",
+            "name": "Algorithms",
+            "credits": 3
+          },
+          {
+            "code": "AI2100",
+            "name": "Deep Learning",
+            "credits": 3
+          },
+          {
+            "code": "EE2101",
+            "name": "Control Systems",
+            "credits": 3
+          },
+          {
+            "code": "AI2113",
+            "name": "Optimization - II",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Electives",
+            "credits": 1
+          },
+          {
+            "code": "AI3013",
+            "name": "AI for Humanity",
+            "credits": 3
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 3,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "BT1010",
+            "name": "Intro to Life Sciences",
+            "credits": 1
+          },
+          {
+            "code": "AI3000",
+            "name": "Reinforcement Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI4000",
+            "name": "Robotics",
+            "credits": 3
+          },
+          {
+            "code": "AI3005",
+            "name": "AI Project",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Electives",
+            "credits": 1
+          },
+          {
+            "name": "AI Elective",
+            "credits": 3
+          },
+          {
+            "name": "Free Elective",
+            "credits": 3
+          }
+        ],
+        "total": 17
+      },
+      {
+        "year": 3,
+        "term": "Even",
+        "courses": [
+          {
+            "name": "Free Elective",
+            "credits": 3
+          },
+          {
+            "code": "AI3703",
+            "name": "Natural Language Processing",
+            "credits": 3
+          },
+          {
+            "code": "AI3603",
+            "name": "Computer Vision",
+            "credits": 3
+          },
+          {
+            "code": "MA2570",
+            "name": "Applied Statistics",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 1
+          },
+          {
+            "name": "AI Elective",
+            "credits": 3
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 4,
+        "term": "Odd",
+        "courses": [
+          {
+            "name": "AI Electives (see baskets)",
+            "credits": 9
+          },
+          {
+            "name": "Internship*"
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 1
+          },
+          {
+            "name": "Free Elective",
+            "credits": 6
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 4,
+        "term": "Even",
+        "courses": [
+          {
+            "name": "AI Electives (see baskets)",
+            "credits": 15
+          },
+          {
+            "code": "LAxxxx",
+            "name": "Ethics and Values",
+            "credits": 1
+          }
+        ],
+        "total": 16
+      }
+    ],
+    "notes": [
+      "* Internship: 6 credits can be credited from internship.",
+      "Out of 27 department electives, 15 must be from the baskets (as specified below). The remaining 12 credits can be any of the remaining basket courses.",
+      "Six credits of Department Electives in the seventh semester can optionally be converted to a semester-long internship in the seventh semester. The onus is on the student to distribute/complete the remaining 9 credits in the eighth semester.",
+      "Electives not in the baskets below can be considered in a given basket with the approval of faculty advisor (e.g. a new AI elective offered by a new faculty).",
+      "Mini-project courses AI 3015, AI 4005, AI 4015 can be taken as followup to AI3005 in Sem 6,7,8 respectively as department electives."
+    ],
+    "creditSummary": {
+      "rows": [
+        {
+          "category": "Free Elective",
+          "credits": 12,
+          "percentage": "9.30%"
+        },
+        {
+          "category": "Basic Science",
+          "credits": 17,
+          "percentage": "13.18%"
+        },
+        {
+          "category": "Basic Engineering Skills",
+          "credits": 16,
+          "percentage": "12.40%"
+        },
+        {
+          "category": "Department Elective",
+          "credits": 30,
+          "percentage": "23.26%"
+        },
+        {
+          "category": "Department Core",
+          "credits": 44,
+          "percentage": "34.11%"
+        },
+        {
+          "category": "LA/CA",
+          "credits": 10,
+          "percentage": "7.75%"
+        }
+      ],
+      "total": 129
+    }
+  },
+  {
+    "id": "btech-2023",
+    "programme": "B.Tech",
+    "label": "2022 and 2023 batches",
+    "title": "B.Tech in Artificial Intelligence (2022 and 2023 batches)",
+    "semesters": [
+      {
+        "year": 1,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "MA1110",
+            "name": "Calculus I",
+            "credits": 1
+          },
+          {
+            "code": "MA1220",
+            "name": "Calculus II",
+            "credits": 1
+          },
+          {
+            "code": "EP1108",
+            "name": "Modern Physics",
+            "credits": 2
+          },
+          {
+            "code": "CY1010",
+            "name": "Environmental Chemistry",
+            "credits": 2
+          },
+          {
+            "code": "ID1063",
+            "name": "Programming",
+            "credits": 3
+          },
+          {
+            "code": "CS1010",
+            "name": "Discrete Math for Computer Science",
+            "credits": 3
+          },
+          {
+            "code": "AI1001",
+            "name": "Intro to AI",
+            "credits": 1
+          },
+          {
+            "code": "LA1760",
+            "name": "English Communication",
+            "credits": 2
+          }
+        ],
+        "total": 15
+      },
+      {
+        "year": 1,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "EE1203",
+            "name": "Vector Calculus",
+            "credits": 1
+          },
+          {
+            "code": "MA1150",
+            "name": "Differential Equations",
+            "credits": 1
+          },
+          {
+            "code": "MA1230",
+            "name": "Series of Functions",
+            "credits": 1
+          },
+          {
+            "code": "BM1030",
+            "name": "Bioengineering",
+            "credits": 2
+          },
+          {
+            "code": "AI1104",
+            "name": "Programming for AI",
+            "credits": 1
+          },
+          {
+            "code": "ID1054",
+            "name": "Digital Fabrication",
+            "credits": 2
+          },
+          {
+            "code": "AI1100",
+            "name": "Artificial Intelligence",
+            "credits": 1
+          },
+          {
+            "code": "AI1110",
+            "name": "Probability and Random Variables",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 3
+          }
+        ],
+        "total": 15
+      },
+      {
+        "year": 2,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "MA2150",
+            "name": "Introduction to Metric Spaces",
+            "credits": 1
+          },
+          {
+            "code": "EE1206",
+            "name": "Linear Systems and Signal Processing",
+            "credits": 3
+          },
+          {
+            "code": "ID2230",
+            "name": "Data Structures",
+            "credits": 3
+          },
+          {
+            "code": "CS2323",
+            "name": "Computer Architecture",
+            "credits": 3
+          },
+          {
+            "code": "CS3550",
+            "name": "DBMS - I",
+            "credits": 1
+          },
+          {
+            "code": "CS3510",
+            "name": "OS - I",
+            "credits": 1
+          },
+          {
+            "code": "EE2100",
+            "name": "Matrix Theory",
+            "credits": 3
+          },
+          {
+            "code": "LA1770",
+            "name": "Personality Development/LA/CA Elective",
+            "credits": 1
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 1
+          }
+        ],
+        "total": 17
+      },
+      {
+        "year": 2,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "MA4240",
+            "name": "Applied Statistics",
+            "credits": 3
+          },
+          {
+            "code": "CS3320",
+            "name": "Compilers - I",
+            "credits": 1
+          },
+          {
+            "code": "AI2101",
+            "name": "Convex Optimization",
+            "credits": 3
+          },
+          {
+            "code": "CS2443",
+            "name": "Algorithms",
+            "credits": 3
+          },
+          {
+            "code": "AI2000",
+            "name": "Foundations of Machine Learning",
+            "credits": 3
+          },
+          {
+            "code": "CS3563",
+            "name": "DBMS - II",
+            "credits": 3
+          },
+          {
+            "code": "EM3020",
+            "name": "Intro to Entrepreneurship",
+            "credits": 1
+          }
+        ],
+        "total": 17
+      },
+      {
+        "year": 3,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "MA3060",
+            "name": "Numerical Analysis",
+            "credits": 3
+          },
+          {
+            "code": "EE2101",
+            "name": "Control Systems",
+            "credits": 3
+          },
+          {
+            "code": "AI2100",
+            "name": "Concentration Inequalities",
+            "credits": 1
+          },
+          {
+            "code": "AI3000",
+            "name": "Reinforcement Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI4000",
+            "name": "Robotics",
+            "credits": 3
+          },
+          {
+            "code": "AI2100",
+            "name": "Deep Learning",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Electives",
+            "credits": 1
+          }
+        ],
+        "total": 17
+      },
+      {
+        "year": 3,
+        "term": "Even",
+        "courses": [
+          {
+            "name": "Free Elective",
+            "credits": 6
+          },
+          {
+            "code": "AI3703",
+            "name": "Natural Language Processing",
+            "credits": 3
+          },
+          {
+            "code": "AI3603",
+            "name": "Computer Vision",
+            "credits": 3
+          },
+          {
+            "name": "AI Elective",
+            "credits": 3
+          },
+          {
+            "name": "LA/CA Elective",
+            "credits": 1
+          }
+        ],
+        "total": 16
+      },
+      {
+        "year": 4,
+        "term": "Odd",
+        "courses": [
+          {
+            "name": "Free Elective",
+            "credits": 6
+          },
+          {
+            "name": "Internship*"
+          },
+          {
+            "name": "AI Electives (see baskets)",
+            "credits": 9
+          }
+        ],
+        "total": 15
+      },
+      {
+        "year": 4,
+        "term": "Even",
+        "courses": [
+          {
+            "name": "AI Electives (see baskets)",
+            "credits": 15
+          },
+          {
+            "code": "LAxxxx",
+            "name": "Ethics and Values",
+            "credits": 1
+          }
+        ],
+        "total": 16
+      }
+    ],
+    "notes": [
+      "* Internship: 6 credits can be credited from internship.",
+      "Out of 27 department electives, 15 must be from the baskets (as specified below). The remaining 12 credits can be any of the remaining basket courses.",
+      "Six credits of Department Electives in the seventh semester can optionally be converted to a semester-long internship in the seventh semester. The onus is on the student to distribute/complete the remaining 9 credits in the eighth semester.",
+      "Electives not in the baskets below can be considered in a given basket with the approval of faculty advisor (e.g. a new AI elective offered by a new faculty)."
+    ],
+    "creditSummary": {
+      "rows": [
+        {
+          "category": "Free Elective",
+          "credits": 12,
+          "percentage": "9.38%"
+        },
+        {
+          "category": "Basic Science",
+          "credits": 16,
+          "percentage": "12.50%"
+        },
+        {
+          "category": "Basic Engineering Skills",
+          "credits": 16,
+          "percentage": "12.50%"
+        },
+        {
+          "category": "Department Elective",
+          "credits": 27,
+          "percentage": "21.09%"
+        },
+        {
+          "category": "Department Core",
+          "credits": 46,
+          "percentage": "35.94%"
+        },
+        {
+          "category": "LA/CA",
+          "credits": 11,
+          "percentage": "8.59%"
+        }
+      ],
+      "total": 128
+    }
+  },
+  {
+    "id": "btech-electives",
+    "programme": "B.Tech",
+    "label": "Elective baskets",
+    "title": "B.Tech elective baskets",
+    "semesters": [],
+    "notes": [],
+    "lists": [
+      {
+        "title": "Basket: Core AI and ML (At least 6 credits from the following)",
+        "courses": [
+          {
+            "code": "AI3102",
+            "name": "Sequence models"
+          },
+          {
+            "code": "AI5040",
+            "name": "Game Theory and Mechanism Design"
+          },
+          {
+            "code": "AI5120",
+            "name": "Explainability in ML"
+          },
+          {
+            "code": "CS5350",
+            "name": "Bayesian Data Analysis"
+          },
+          {
+            "code": "CS5470",
+            "name": "Theory of Learning and Kernel Methods"
+          },
+          {
+            "code": "CS5120",
+            "name": "Probability in Computing"
+          },
+          {
+            "code": "CS6360",
+            "name": "Advanced topics in Machine Learning"
+          },
+          {
+            "code": "EE5604",
+            "name": "Intro to Statistical Learning theory"
+          },
+          {
+            "code": "EE5605",
+            "name": "Kernel Methods for ML"
+          },
+          {
+            "code": "EE5470",
+            "name": "Nonlinear Control Techniques"
+          },
+          {
+            "code": "EE5903",
+            "name": "Information Theory, Coding and Inference"
+          },
+          {
+            "code": "EE5328",
+            "name": "Introduction to Submodular Functions"
+          }
+        ]
+      },
+      {
+        "title": "Basket: Data Analytics (At least 3 credits from following)",
+        "courses": [
+          {
+            "code": "CS6890",
+            "name": "Fraud Analytics Using Predictive and Social Network Techniques"
+          },
+          {
+            "code": "CS5600",
+            "name": "Data Mining"
+          },
+          {
+            "code": "CS6460",
+            "name": "Visual Big Data Analytics"
+          },
+          {
+            "code": "CS5320",
+            "name": "Distributed Computing"
+          },
+          {
+            "code": "CS6713",
+            "name": "Scalable algorithms for data analysis"
+          },
+          {
+            "code": "CS6070",
+            "name": "Tensor: Techniques, Algorithms and Applications"
+          },
+          {
+            "code": "CS3563",
+            "name": "Introduction to DBMS II"
+          },
+          {
+            "code": "MA4143",
+            "name": "Introduction to Time Series Analysis"
+          },
+          {
+            "code": "MA4043",
+            "name": "Algebro-Geometric Methods in Data Analysis: Theory, Applications and Algorithms"
+          }
+        ]
+      },
+      {
+        "title": "Basket: Speech, Vision and Language Technologies (At least 3 credits from the following)",
+        "courses": [
+          {
+            "code": "CS6370",
+            "name": "Information Retrieval"
+          },
+          {
+            "code": "CS5700",
+            "name": "Text processing and Retrieval"
+          },
+          {
+            "code": "CS6870",
+            "name": "Surveillance Video Analytics"
+          },
+          {
+            "code": "CS6803",
+            "name": "Topics in Natural Language Processing"
+          },
+          {
+            "code": "CS6140",
+            "name": "Video Content Analysis"
+          },
+          {
+            "code": "HT5083",
+            "name": "Text-to-Speech Systems for Indian Languages"
+          },
+          {
+            "code": "MA4143",
+            "name": "Introduction to Time Series Analysis"
+          },
+          {
+            "code": "EE6307",
+            "name": "Speech Systems"
+          },
+          {
+            "code": "EE6310",
+            "name": "Image and Video Processing"
+          }
+        ]
+      },
+      {
+        "title": "Basket: Other Applications of AI (At least 3 credits from the following)",
+        "courses": [
+          {
+            "code": "AI5153",
+            "name": "Mobile Robotics"
+          },
+          {
+            "code": "BM5020",
+            "name": "Artificial Intelligence in Biomedicine and Healthcare"
+          },
+          {
+            "code": "BT3203",
+            "name": "Machine learning for Bioinformatics"
+          },
+          {
+            "code": "BM5033",
+            "name": "Statistical Inference Methods in Bioengineering"
+          },
+          {
+            "code": "BM6140",
+            "name": "Theoretical and Computational Neuroscience"
+          },
+          {
+            "code": "SM5010",
+            "name": "Autonomous Navigation"
+          },
+          {
+            "code": "AI 5163",
+            "name": "Cybersecurity and AI"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "btech-minor",
+    "programme": "B.Tech",
+    "label": "Minor in AI",
+    "title": "Minor in AI (B.Tech)",
+    "semesters": [],
+    "notes": [
+      "Students have to finish a total of 12 credits, with at least one course from each of the categories (rows) above. If a student has already completed some of these categories as part of the regular B.Tech Program, the student should take an equivalent number of elective credits to compensate.",
+      "Electives not in the given basket lists can be considered in a given basket with approval of faculty advisor (e.g. a new AI elective offered by a new faculty)."
+    ],
+    "lists": [
+      {
+        "title": "Minor in AI Curriculum",
+        "courses": [
+          {
+            "code": "AI2000 (or) AI5000 (or) CS5590 (or) CS3390 (or) EE2802",
+            "name": "Foundations of Machine Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI2100 (or) AI5100",
+            "name": "Deep Learning",
+            "credits": 3
+          },
+          {
+            "code": "List Below",
+            "name": "Electives",
+            "credits": 6
+          }
+        ]
+      },
+      {
+        "title": "Elective List for Minor in AI",
+        "courses": [
+          {
+            "code": "AI3102",
+            "name": "Sequence models"
+          },
+          {
+            "code": "AI5040",
+            "name": "Game Theory and Mechanism Design"
+          },
+          {
+            "code": "AI5120",
+            "name": "Explainability in ML"
+          },
+          {
+            "code": "AI5153",
+            "name": "Mobile Robotics"
+          },
+          {
+            "code": "CS5350",
+            "name": "Bayesian Data Analysis"
+          },
+          {
+            "code": "CS5470",
+            "name": "Theory of Learning and Kernel Methods"
+          },
+          {
+            "code": "CS5120",
+            "name": "Probability in Computing"
+          },
+          {
+            "code": "CS6360",
+            "name": "Advanced topics in Machine Learning"
+          },
+          {
+            "code": "CS6370",
+            "name": "Information Retrieval"
+          },
+          {
+            "code": "CS5700",
+            "name": "Text processing and Retrieval"
+          },
+          {
+            "code": "CS6870",
+            "name": "Surveillance Video Analytics"
+          },
+          {
+            "code": "CS6803",
+            "name": "Topics in Natural Language Processing"
+          },
+          {
+            "code": "CS6140",
+            "name": "Video Content Analysis"
+          },
+          {
+            "code": "CS6890",
+            "name": "Fraud Analytics Using Predictive and Social Network Techniques"
+          },
+          {
+            "code": "CS5600",
+            "name": "Data Mining"
+          },
+          {
+            "code": "CS6460",
+            "name": "Visual Big Data Analytics"
+          },
+          {
+            "code": "CS5320",
+            "name": "Distributed Computing"
+          },
+          {
+            "code": "CS6713",
+            "name": "Scalable algorithms for data analysis"
+          },
+          {
+            "code": "CS6070",
+            "name": "Tensor: Techniques, Algorithms and Applications"
+          },
+          {
+            "code": "CS3563",
+            "name": "Introduction to DBMS II"
+          },
+          {
+            "code": "BM5020",
+            "name": "Artificial Intelligence in Biomedicine and Healthcare"
+          },
+          {
+            "code": "BT3203",
+            "name": "Machine learning for Bioinformatics"
+          },
+          {
+            "code": "BM5033",
+            "name": "Statistical Inference Methods in Bioengineering"
+          },
+          {
+            "code": "BM6140",
+            "name": "Theoretical and Computational Neuroscience"
+          },
+          {
+            "code": "HT5083",
+            "name": "Text-to-Speech Systems for Indian Languages"
+          },
+          {
+            "code": "MA4143",
+            "name": "Introduction to Time Series Analysis"
+          },
+          {
+            "code": "MA4043",
+            "name": "Algebro-Geometric Methods in Data Analysis: Theory, Applications and Algorithms"
+          },
+          {
+            "code": "EE5604",
+            "name": "Intro to Statistical Learning theory"
+          },
+          {
+            "code": "EE5605",
+            "name": "Kernel Methods for ML"
+          },
+          {
+            "code": "EE5470",
+            "name": "Nonlinear Control Techniques"
+          },
+          {
+            "code": "EE5903",
+            "name": "Information Theory, Coding and Inference"
+          },
+          {
+            "code": "EE5328",
+            "name": "Introduction to Submodular Functions"
+          },
+          {
+            "code": "EE6307",
+            "name": "Speech Systems"
+          },
+          {
+            "code": "EE6310",
+            "name": "Image and Video Processing"
+          },
+          {
+            "code": "SM5010",
+            "name": "Autonomous Navigation"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mtech-2yr",
+    "programme": "M.Tech",
+    "label": "2 years (TA)",
+    "title": "M.Tech (2 years)",
+    "semesters": [
+      {
+        "year": 1,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "AI5030",
+            "name": "Probability and Stochastic Processes",
+            "credits": 3
+          },
+          {
+            "code": "AI5000",
+            "name": "Foundations of Machine Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI5110",
+            "name": "Linear Algebra and Applications",
+            "credits": 3
+          },
+          {
+            "name": "AI Elective **",
+            "credits": 3
+          },
+          {
+            "code": "LA 5180",
+            "name": "Communication Skills: Advanced *",
+            "credits": 1
+          }
+        ],
+        "total": 13
+      },
+      {
+        "year": 1,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "AI5100",
+            "name": "Deep Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI5120",
+            "name": "Topics in Optimization",
+            "credits": 3
+          },
+          {
+            "name": "AI Electives**",
+            "credits": 6
+          },
+          {
+            "code": "AI 5016",
+            "name": "Industry Lecture series *",
+            "credits": 1
+          }
+        ],
+        "total": 13
+      },
+      {
+        "year": 1,
+        "term": "Summer",
+        "courses": [
+          {
+            "code": "AI6105",
+            "name": "Thesis Stage - I",
+            "credits": 3
+          }
+        ],
+        "total": 3
+      },
+      {
+        "year": 2,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "AI6205",
+            "name": "Thesis stage – II",
+            "credits": 9
+          }
+        ],
+        "total": 9
+      },
+      {
+        "year": 2,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "AI6305",
+            "name": "Thesis stage – III",
+            "credits": 12
+          }
+        ],
+        "total": 12
+      }
+    ],
+    "notes": [
+      "*Communication Skills and *Industry lecture series may be taken either in sem 1 or sem 2 depending on the availability.",
+      "** Department electives can be completed within the first 3 semesters.",
+      "Electives not in the given lists can be considered with approval of faculty advisor and DPGC (e.g. a new AI elective offered by a new faculty).",
+      "The above displayed curriculum is effective July 2026 onwards."
+    ]
+  },
+  {
+    "id": "mtech-ra-july",
+    "programme": "M.Tech",
+    "label": "3 years (RA), July",
+    "title": "M.Tech RA, July admission (3 years)",
+    "semesters": [
+      {
+        "year": 1,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "AI5030",
+            "name": "Probability and Stochastic Processes",
+            "credits": 3
+          },
+          {
+            "code": "AI5000",
+            "name": "Foundations of Machine Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI5110",
+            "name": "Linear Algebra and Applications",
+            "credits": 3
+          },
+          {
+            "code": "LA5180",
+            "name": "Communication Skills : Advanced *",
+            "credits": 1
+          }
+        ],
+        "total": 10
+      },
+      {
+        "year": 1,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "AI5100",
+            "name": "Deep Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI5120",
+            "name": "Topics in Optimization",
+            "credits": 3
+          },
+          {
+            "name": "AI Electives **",
+            "credits": 3
+          },
+          {
+            "code": "AI5016",
+            "name": "Industry Lecture series *",
+            "credits": 1
+          }
+        ],
+        "total": 10
+      },
+      {
+        "year": 2,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "AI6115",
+            "name": "Thesis Stage - I",
+            "credits": 3
+          },
+          {
+            "name": "AI Electives **",
+            "credits": 6
+          }
+        ],
+        "total": 9
+      },
+      {
+        "year": 2,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "AI6215",
+            "name": "Thesis stage – II",
+            "credits": 6
+          }
+        ],
+        "total": 6
+      },
+      {
+        "year": 3,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "AI6315",
+            "name": "Thesis stage – III",
+            "credits": 6
+          }
+        ],
+        "total": 6
+      },
+      {
+        "year": 3,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "AI6415",
+            "name": "Thesis stage – IV",
+            "credits": 9
+          }
+        ],
+        "total": 9
+      }
+    ],
+    "notes": [
+      "*Communication Skills and *Industry lecture series may be taken either in sem 1 and sem 2 depending on the availability.",
+      "**Department electives can be completed within the first 4 semesters.",
+      "Electives not in the given basket lists can be considered with approval of faculty advisor and DPGC (e.g. a new AI elective offered by a new faculty).",
+      "The above displayed curriculum is effective July 2026 onwards."
+    ],
+    "creditSummary": {
+      "rows": [
+        {
+          "category": "Department Elective",
+          "credits": 9,
+          "percentage": "18.00%"
+        },
+        {
+          "category": "Department Core",
+          "credits": 39,
+          "percentage": "78.00%"
+        },
+        {
+          "category": "LA/CA",
+          "credits": 2,
+          "percentage": "4.00%"
+        }
+      ],
+      "total": 50
+    }
+  },
+  {
+    "id": "mtech-ra-january",
+    "programme": "M.Tech",
+    "label": "3 years (RA), January",
+    "title": "M.Tech RA, January admission (3 years)",
+    "semesters": [
+      {
+        "year": 1,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "AI5030",
+            "name": "Probability and Stochastic Processes",
+            "credits": 3
+          },
+          {
+            "code": "AI5000",
+            "name": "Foundations of Machine Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI5120",
+            "name": "Topics in Optimization",
+            "credits": 3
+          },
+          {
+            "code": "LA5180",
+            "name": "Communication Skills : Advanced *",
+            "credits": 1
+          }
+        ],
+        "total": 10
+      },
+      {
+        "year": 1,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "AI5100",
+            "name": "Deep Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI5110",
+            "name": "Linear Algebra and Applications",
+            "credits": 3
+          },
+          {
+            "name": "AI Electives **",
+            "credits": 3
+          },
+          {
+            "code": "AI5016",
+            "name": "Industry Lecture series *",
+            "credits": 1
+          }
+        ],
+        "total": 10
+      },
+      {
+        "year": 2,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "AI6115",
+            "name": "Thesis Stage - I",
+            "credits": 3
+          },
+          {
+            "name": "AI Electives **",
+            "credits": 6
+          }
+        ],
+        "total": 9
+      },
+      {
+        "year": 2,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "AI6215",
+            "name": "Thesis stage – II",
+            "credits": 6
+          }
+        ],
+        "total": 6
+      },
+      {
+        "year": 3,
+        "term": "Odd",
+        "courses": [
+          {
+            "code": "AI6315",
+            "name": "Thesis stage – III",
+            "credits": 6
+          }
+        ],
+        "total": 6
+      },
+      {
+        "year": 3,
+        "term": "Even",
+        "courses": [
+          {
+            "code": "AI6415",
+            "name": "Thesis stage – IV",
+            "credits": 9
+          }
+        ],
+        "total": 9
+      }
+    ],
+    "notes": [
+      "*Communication Skills and *Industry lecture series may be taken either in sem 1 and sem 2 depending on the availability.",
+      "**Department electives can be completed within the first 4 semesters.",
+      "Electives not in the given lists can be considered with approval of faculty advisor and DPGC (e.g. a new AI elective offered by a new faculty).",
+      "The above displayed curriculum is effective July 2026 onwards."
+    ],
+    "creditSummary": {
+      "rows": [
+        {
+          "category": "Department Elective",
+          "credits": 6,
+          "percentage": "12.00%"
+        },
+        {
+          "category": "Department Core",
+          "credits": 42,
+          "percentage": "84.00%"
+        },
+        {
+          "category": "LA/CA",
+          "credits": 2,
+          "percentage": "4.00%"
+        }
+      ],
+      "total": 50
+    }
+  },
+  {
+    "id": "mtech-electives",
+    "programme": "M.Tech",
+    "label": "Electives",
+    "title": "M.Tech electives",
+    "semesters": [],
+    "notes": [],
+    "lists": [
+      {
+        "title": "Elective list",
+        "courses": [
+          {
+            "name": "Intro to Statistical Learning Theory",
+            "credits": 1
+          },
+          {
+            "name": "Kernel Methods",
+            "credits": 1
+          },
+          {
+            "name": "Sequence Models",
+            "credits": 1
+          },
+          {
+            "name": "Brain and Neuroscience",
+            "credits": 1
+          },
+          {
+            "name": "Optimization Methods in Machine Learning / Convex Optimization",
+            "credits": 3
+          },
+          {
+            "name": "Bayesian Data Analysis",
+            "credits": 2
+          },
+          {
+            "name": "Nonlinear Control Techniques",
+            "credits": 3
+          },
+          {
+            "name": "Information Theory and Coding",
+            "credits": 3
+          },
+          {
+            "name": "Stochastic Processes for Machine Learning",
+            "credits": 1
+          },
+          {
+            "name": "Introduction to Submodular Functions",
+            "credits": 1
+          },
+          {
+            "name": "Artificial Intelligence",
+            "credits": 2
+          },
+          {
+            "name": "Natural Language Processing",
+            "credits": 3
+          },
+          {
+            "name": "Information Retrieval",
+            "credits": 3
+          },
+          {
+            "name": "Text Processing",
+            "credits": 3
+          },
+          {
+            "name": "Data Mining",
+            "credits": 3
+          },
+          {
+            "name": "Computer Vision",
+            "credits": 3
+          },
+          {
+            "name": "Speech Systems",
+            "credits": 3
+          },
+          {
+            "name": "Image and Video Processing",
+            "credits": 3
+          },
+          {
+            "name": "Surveillance Video Analytics, Visual Big Data Analytics, Video Content Analysis",
+            "credits": 3
+          },
+          {
+            "name": "Computer Vision for Autonomous Vehicle Technology",
+            "credits": 3
+          },
+          {
+            "name": "Parallel & Concurrent Programming",
+            "credits": 3
+          },
+          {
+            "name": "Distributed Computing",
+            "credits": 3
+          },
+          {
+            "name": "An Overview of Reinforcement Learning",
+            "credits": 3
+          },
+          {
+            "name": "Game Theory and Mechanism Design",
+            "credits": 3
+          },
+          {
+            "name": "Neuromorphic Artificial Intelligence",
+            "credits": 3
+          },
+          {
+            "name": "Explainability in Machine Learning",
+            "credits": 3
+          },
+          {
+            "name": "AI and Sensors",
+            "credits": 3
+          },
+          {
+            "name": "Mobile Robotics",
+            "credits": 3
+          },
+          {
+            "name": "Cybersecurity and AI",
+            "credits": 2
+          },
+          {
+            "name": "Stochastic Processes and Applications",
+            "credits": 3
+          },
+          {
+            "name": "Generative Artificial Intelligence",
+            "credits": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phd-direct",
+    "programme": "PhD",
+    "label": "Direct PhD",
+    "title": "Direct PhD",
+    "semesters": [],
+    "notes": [
+      "Direct PhD candidates need to complete 24 credits of coursework in 1 year with 15 credits of mandatory (departmental core) courses.",
+      "Electives not in given list can be considered with approval of faculty advisor and DPGC.",
+      "The above displayed curriculum is effective July 2026 onwards."
+    ],
+    "lists": [
+      {
+        "title": "Coursework",
+        "courses": [
+          {
+            "code": "AI5000",
+            "name": "Foundations of Machine Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI5030",
+            "name": "Probability and Stochastic Processes",
+            "credits": 3
+          },
+          {
+            "code": "AI5100",
+            "name": "Deep Learning",
+            "credits": 3
+          },
+          {
+            "code": "AI5110",
+            "name": "Linear Algebra and Applications",
+            "credits": 3
+          },
+          {
+            "code": "AI5120",
+            "name": "Topics in Optimization",
+            "credits": 3
+          },
+          {
+            "name": "AI Electives",
+            "credits": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phd-regular",
+    "programme": "PhD",
+    "label": "Regular / External PhD",
+    "title": "Regular and External PhD",
+    "semesters": [],
+    "notes": [
+      "External PhD candidates need to complete 12 credits of coursework in 1 year with 3 credits of mandatory (departmental core) courses.",
+      "Electives not in the given list can be considered with approval of faculty advisor and DPGC.",
+      "The above displayed curriculum is effective July 2026 onwards."
+    ],
+    "lists": [
+      {
+        "title": "Coursework",
+        "courses": [
+          {
+            "code": "AI5000",
+            "name": "Foundations of Machine Learning",
+            "credits": 3
+          },
+          {
+            "name": "AI Electives",
+            "credits": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phd-electives",
+    "programme": "PhD",
+    "label": "Electives",
+    "title": "PhD electives",
+    "semesters": [],
+    "notes": [],
+    "lists": [
+      {
+        "title": "Elective list",
+        "courses": [
+          {
+            "name": "Intro to Statistical Learning Theory",
+            "credits": 1
+          },
+          {
+            "name": "Kernel Methods",
+            "credits": 1
+          },
+          {
+            "name": "Sequence Models",
+            "credits": 1
+          },
+          {
+            "name": "Brain and Neuroscience",
+            "credits": 1
+          },
+          {
+            "name": "Optimization Methods in Machine Learning / Convex Optimization",
+            "credits": 3
+          },
+          {
+            "name": "Bayesian Data Analysis",
+            "credits": 2
+          },
+          {
+            "name": "Nonlinear Control Techniques",
+            "credits": 3
+          },
+          {
+            "name": "Information Theory and Coding",
+            "credits": 3
+          },
+          {
+            "name": "Stochastic Processes for Machine Learning",
+            "credits": 1
+          },
+          {
+            "name": "Introduction to Submodular Functions",
+            "credits": 1
+          },
+          {
+            "name": "Artificial Intelligence",
+            "credits": 2
+          },
+          {
+            "name": "Natural Language Processing",
+            "credits": 3
+          },
+          {
+            "name": "Information Retrieval",
+            "credits": 3
+          },
+          {
+            "name": "Text Processing",
+            "credits": 3
+          },
+          {
+            "name": "Data Mining",
+            "credits": 3
+          },
+          {
+            "name": "Computer Vision",
+            "credits": 3
+          },
+          {
+            "name": "Speech Systems",
+            "credits": 3
+          },
+          {
+            "name": "Image and Video Processing",
+            "credits": 3
+          },
+          {
+            "name": "Surveillance Video Analytics, Visual Big Data Analytics, Video Content Analysis",
+            "credits": 3
+          },
+          {
+            "name": "Computer Vision for Autonomous Vehicle Technology",
+            "credits": 3
+          },
+          {
+            "name": "Parallel & Concurrent Programming",
+            "credits": 3
+          },
+          {
+            "name": "Distributed Computing",
+            "credits": 3
+          },
+          {
+            "name": "An Overview of Reinforcement Learning",
+            "credits": 3
+          },
+          {
+            "name": "Game Theory and Mechanism Design",
+            "credits": 3
+          },
+          {
+            "name": "Neuromorphic Artificial Intelligence",
+            "credits": 3
+          },
+          {
+            "name": "Explainability in Machine Learning",
+            "credits": 3
+          },
+          {
+            "name": "AI and Sensors",
+            "credits": 3
+          },
+          {
+            "name": "Mobile Robotics",
+            "credits": 3
+          },
+          {
+            "name": "Cybersecurity and AI",
+            "credits": 2
+          },
+          {
+            "name": "Stochastic Processes and Applications",
+            "credits": 3
+          },
+          {
+            "name": "Generative Artificial Intelligence",
+            "credits": 3
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,315 @@
+[
+  {
+    "id": "soumya-jana",
+    "name": "Soumya Jana",
+    "group": "leadership",
+    "role": "Head of the Department",
+    "office": "C-714, EE-607",
+    "image": "/images/people/soumya-jana.webp",
+    "researchInterests": "Multimedia Signal Processing, Information Theory, AI for Healthcare",
+    "profileUrl": "https://people.iith.ac.in/jana/"
+  },
+  {
+    "id": "m-vidyasagar",
+    "name": "M Vidyasagar",
+    "group": "leadership",
+    "role": "Distinguished Professor",
+    "image": "/images/people/m-vidyasagar.webp",
+    "researchInterests": "Systems and Control Theory, Reinforcement Learning",
+    "profileUrl": "https://people.iith.ac.in/m_vidyasagar/"
+  },
+  {
+    "id": "ganesh-ghalme",
+    "name": "Ganesh Ghalme",
+    "group": "core",
+    "office": "C-708(B)",
+    "image": "/images/people/ganesh-ghalme.webp",
+    "researchInterests": "Game Theory, Mechanism Design, Fairness in Machine Learning, Multi-armed Bandits",
+    "profileUrl": "https://sites.google.com/view/ganeshghalme/home"
+  },
+  {
+    "id": "konda-reddy-mopuri",
+    "name": "Konda Reddy Mopuri",
+    "group": "core",
+    "office": "C-704(C)",
+    "image": "/images/people/konda-reddy-mopuri.webp",
+    "researchInterests": "Computer Vision, Artificial Intelligence",
+    "profileUrl": "https://krmopuri.github.io/"
+  },
+  {
+    "id": "pn-karthik",
+    "name": "PN Karthik",
+    "group": "core",
+    "office": "C-704(A)",
+    "image": "/images/people/pn-karthik.webp",
+    "researchInterests": "Multi-armed bandits, federated learning, differential privacy, information theory, statistics",
+    "profileUrl": "https://karthikpn.com/"
+  },
+  {
+    "id": "gogulapati-sreedurga",
+    "name": "Gogulapati Sreedurga",
+    "group": "core",
+    "office": "C-708(A)",
+    "image": "/images/people/gogulapati-sreedurga.webp",
+    "researchInterests": "Social Choice Theory, Preference Learning, Algorithmic Game Theory, Multi-Agent Systems",
+    "profileUrl": "https://gsreedurga.wixsite.com/mysite"
+  },
+  {
+    "id": "phanindra-jampana",
+    "name": "Phanindra Jampana",
+    "group": "core",
+    "office": "A-607",
+    "image": "/images/people/phanindra-jampana.webp",
+    "researchInterests": "Compressed Sensing, Electrical Resistance Tomography, Control and Identification",
+    "profileUrl": "https://iith.ac.in/che/pjampana/"
+  },
+  {
+    "id": "r-prasanth-kumar",
+    "name": "R Prasanth Kumar",
+    "group": "core",
+    "office": "C-415",
+    "image": "/images/people/r-prasanth-kumar.webp",
+    "researchInterests": "Physical AI, multi-robot systems, human-robot interaction, humanoid/biped robots, aerial robots/UAVs, underwater robots, trans-medium robots, reinforcement learning",
+    "profileUrl": "https://people.iith.ac.in/rpkumar/"
+  },
+  {
+    "id": "venkatraman-renganathan",
+    "name": "Venkatraman Renganathan",
+    "group": "core",
+    "office": "C-705(A)",
+    "image": "/images/people/venkatraman-renganathan.webp",
+    "researchInterests": "Robust Control, Stochastic Control, Risk Aware Robotics, Risk Aware AI",
+    "profileUrl": "https://venkatramanrenganathan.github.io/"
+  },
+  {
+    "id": "ashesh",
+    "name": "Ashesh",
+    "group": "core",
+    "office": "C-705(B)",
+    "image": "/images/people/ashesh.webp",
+    "researchInterests": "Deep-learning-based image processing, self-supervision methods, application to biological and biomedical data",
+    "profileUrl": "https://ashesh-0.github.io/"
+  },
+  {
+    "id": "swetha-ganesh",
+    "name": "Swetha Ganesh",
+    "group": "core",
+    "office": "C-704(B)",
+    "image": "/images/people/swetha-ganesh.webp",
+    "researchInterests": "Reinforcement Learning, Sequential Decision-Making, Stochastic Optimization",
+    "profileUrl": "https://swethaganesh17.github.io/"
+  },
+  {
+    "id": "ankit-gupta",
+    "name": "Ankit Gupta",
+    "group": "core",
+    "office": "C-705(C)",
+    "image": "/images/people/ankit-gupta.webp",
+    "researchInterests": "Biomolecular Control Theory, Applied Machine Learning, and Stochastic Systems Biology",
+    "profileUrl": "https://people.iith.ac.in/ankit.gupta"
+  },
+  {
+    "id": "c-krishna-mohan",
+    "name": "C Krishna Mohan",
+    "group": "affiliated",
+    "office": "CS-203",
+    "image": "/images/people/c-krishna-mohan.webp",
+    "researchInterests": "Video Content Analysis, Machine Learning, Sparsity Based Methods, Deep Learning",
+    "profileUrl": "https://www.iith.ac.in/~ckm"
+  },
+  {
+    "id": "vineeth-n-balasubramanian",
+    "name": "Vineeth N Balasubramanian",
+    "group": "affiliated",
+    "office": "CS-310",
+    "image": "/images/people/vineeth-n-balasubramanian.webp",
+    "researchInterests": "Machine Learning, Computer Vision",
+    "profileUrl": "https://www.iith.ac.in/~vineethnb"
+  },
+  {
+    "id": "maunendra-desarkar",
+    "name": "Maunendra Desarkar",
+    "group": "affiliated",
+    "office": "CS-506",
+    "image": "/images/people/maunendra-desarkar.webp",
+    "researchInterests": "Natural Language Processing, Recommender Systems, Information Retrieval, Machine Learning",
+    "profileUrl": "https://www.iith.ac.in/~maunendra"
+  },
+  {
+    "id": "srijith-pk",
+    "name": "Srijith PK",
+    "group": "affiliated",
+    "office": "CS-516",
+    "image": "/images/people/srijith-pk.webp",
+    "researchInterests": "Bayesian Data Analysis, Probabilistic Machine Learning, Bayesian Non-Parametrics, Survival Analysis and Text Analytics",
+    "profileUrl": "https://www.iith.ac.in/~srijith"
+  },
+  {
+    "id": "manish-singh",
+    "name": "Manish Singh",
+    "group": "affiliated",
+    "office": "CS-512",
+    "image": "/images/people/manish-singh.webp",
+    "researchInterests": "Databases, Data Mining, HCI, Information Retrieval, Information Visualization",
+    "profileUrl": "https://www.iith.ac.in/~msingh"
+  },
+  {
+    "id": "sri-rama-murty-kodukula",
+    "name": "Sri Rama Murty Kodukula",
+    "group": "affiliated",
+    "image": "/images/people/sri-rama-murty-kodukula.webp",
+    "researchInterests": "Signal Processing, Speech Analysis, Pattern Recognition",
+    "profileUrl": "https://www.iith.ac.in/~ksrm"
+  },
+  {
+    "id": "sumohana-s-channappayya",
+    "name": "Sumohana S Channappayya",
+    "group": "affiliated",
+    "image": "/images/people/sumohana-s-channappayya.webp",
+    "researchInterests": "Image and Video Quality Assessment, Perceptually Optimal Algorithms, Multimedia Communication",
+    "profileUrl": "https://www.iith.ac.in/~sumohana"
+  },
+  {
+    "id": "aditya-t-siripuram",
+    "name": "Aditya T Siripuram",
+    "group": "affiliated",
+    "image": "/images/people/aditya-t-siripuram.webp",
+    "researchInterests": "Signal Processing, Sparse Representations, Sampling Techniques, Optimization",
+    "profileUrl": "https://www.iith.ac.in/~staditya"
+  },
+  {
+    "id": "j-balasubramaniam",
+    "name": "J. Balasubramaniam",
+    "group": "affiliated",
+    "office": "MA303",
+    "image": "/images/people/j-balasubramaniam.webp",
+    "researchInterests": "Fuzzy Logic Connectives, Approximate Reasoning",
+    "profileUrl": "https://www.iith.ac.in/~jbala"
+  },
+  {
+    "id": "subrahmanya-sastry-challa",
+    "name": "Subrahmanya Sastry Challa",
+    "group": "affiliated",
+    "image": "/images/people/subrahmanya-sastry-challa.webp",
+    "researchInterests": "Wavelets, Computed Tomography, Sparsity seeking optimization techniques",
+    "profileUrl": "https://www.iith.ac.in/~csastry"
+  },
+  {
+    "id": "amit-acharyya",
+    "name": "Amit Acharyya",
+    "group": "affiliated",
+    "image": "/images/people/amit-acharyya.webp",
+    "researchInterests": "Signal Processing, Embedded AI, VLSI systems for next generation healthcare systems, Electronic Aspects of Pervasive Computing",
+    "profileUrl": "https://www.iith.ac.in/~amit_acharyya"
+  },
+  {
+    "id": "p-rajalakshmi",
+    "name": "P. Rajalakshmi",
+    "group": "affiliated",
+    "image": "/images/people/p-rajalakshmi.webp",
+    "researchInterests": "AI for Internet of Things, Embedded Systems",
+    "profileUrl": "https://www.iith.ac.in/~raji"
+  },
+  {
+    "id": "sathya-peri",
+    "name": "Sathya Peri",
+    "group": "affiliated",
+    "image": "/images/people/sathya-peri.webp",
+    "researchInterests": "Distributed Systems, Graph Analytics, Parallel Processing",
+    "profileUrl": "https://people.iith.ac.in/sathya_p/"
+  },
+  {
+    "id": "shantanu-desai",
+    "name": "Shantanu Desai",
+    "group": "affiliated",
+    "image": "/images/people/shantanu-desai.webp",
+    "researchInterests": "Machine Learning for Astrophysics",
+    "profileUrl": "https://people.iith.ac.in/shantanud/"
+  },
+  {
+    "id": "abhinav-kumar",
+    "name": "Abhinav Kumar",
+    "group": "affiliated",
+    "image": "/images/people/abhinav-kumar.webp",
+    "researchInterests": "AI in Wireless Communications, Green Cellular Networks, Device to Device Communications",
+    "profileUrl": "https://www.iith.ac.in/~abhinavkumar"
+  },
+  {
+    "id": "s-suryakumar",
+    "name": "S. Suryakumar",
+    "group": "affiliated",
+    "image": "/images/people/s-suryakumar.webp",
+    "researchInterests": "Additive Manufacturing, Design",
+    "profileUrl": "https://www.iith.ac.in/~ssurya"
+  },
+  {
+    "id": "kishalay-mitra",
+    "name": "Kishalay Mitra",
+    "group": "affiliated",
+    "image": "/images/people/kishalay-mitra.webp",
+    "researchInterests": "Engineering Optimization, Machine Learning Applications",
+    "profileUrl": "https://sites.google.com/view/kishalaymitra/home"
+  },
+  {
+    "id": "mohan-raghavan",
+    "name": "Mohan Raghavan",
+    "group": "affiliated",
+    "image": "/images/people/mohan-raghavan.webp",
+    "researchInterests": "Computational Neuroscience",
+    "profileUrl": "https://sites.google.com/view/spinalcordmovementlabs/home"
+  },
+  {
+    "id": "ketan-detroja",
+    "name": "Ketan Detroja",
+    "group": "affiliated",
+    "image": "/images/people/ketan-detroja.webp",
+    "researchInterests": "AI for Control Systems, Reinforcement Learning for Process Control",
+    "profileUrl": "https://www.iith.ac.in/~ketan/index.html"
+  },
+  {
+    "id": "rameshwar-pratap",
+    "name": "Rameshwar Pratap",
+    "group": "affiliated",
+    "image": "/images/people/rameshwar-pratap.webp",
+    "researchInterests": "Scalable Data Analytics, Approximation Algorithms"
+  },
+  {
+    "id": "nixon-patel",
+    "name": "Nixon Patel",
+    "group": "adjunct",
+    "image": "/images/people/nixon-patel.webp",
+    "researchInterests": "Wireless Communications, Applications of AI and Machine learning",
+    "profileUrl": "https://www.linkedin.com/in/nixonpatel"
+  },
+  {
+    "id": "gaurav-sinha",
+    "name": "Gaurav Sinha",
+    "group": "adjunct",
+    "image": "/images/people/gaurav-sinha.webp",
+    "researchInterests": "Algorithms, Artificial Intelligence and mathematics",
+    "profileUrl": "https://www.microsoft.com/en-us/research/people/gauravsinha/"
+  },
+  {
+    "id": "easwara-subramanian",
+    "name": "Easwara Subramanian",
+    "group": "adjunct",
+    "image": "/images/people/easwara-subramanian.webp",
+    "researchInterests": "Stochastic Processes, Reinforcement Learning",
+    "profileUrl": "https://www.linkedin.com/in/easwar-subramanian/"
+  },
+  {
+    "id": "v-l-raju-chinthalapati",
+    "name": "V L Raju Chinthalapati",
+    "group": "adjunct",
+    "image": "/images/people/v-l-raju-chinthalapati.webp",
+    "researchInterests": "Financial Technologies, Quantitative and Computational Finance, Big Data and Analytics, Financial Econometrics, Market Micro Structure, Agent-Based Models, Complexity Science, Operations Research",
+    "profileUrl": "https://www.gold.ac.uk/computing/people/chinthalapati-raju/"
+  },
+  {
+    "id": "boyina-j-rajesh",
+    "name": "Boyina J Rajesh",
+    "group": "adjunct",
+    "image": "/images/people/boyina-j-rajesh.webp",
+    "researchInterests": "Medical AI, Neuro-Engineering & BCIs, Translational MedTech, AI Models for Early Diagnosis and Prognosis of Parkinson’s Disease"
+  }
+]
