@@ -4,11 +4,19 @@ import { formatDate } from "@/utils/dates";
 import SheetImage from "./SheetImage";
 
 /** A News or Research row of the Google Sheet. */
-const UpdateEntry = ({ item }: { item: NewsItem | ResearchItem }) => (
+const UpdateEntry = ({
+  item,
+  showDate = true,
+}: {
+  item: NewsItem | ResearchItem;
+  showDate?: boolean;
+}) => (
   <>
-    <time dateTime={item.date} className="text-sm font-semibold text-accent">
-      {formatDate(item.date)}
-    </time>
+    {showDate && (
+      <time dateTime={item.date} className="text-sm font-semibold text-accent">
+        {formatDate(item.date)}
+      </time>
+    )}
     <h3 className="mt-1">
       {item.link ? (
         <SmartLink href={item.link}>{item.title}</SmartLink>

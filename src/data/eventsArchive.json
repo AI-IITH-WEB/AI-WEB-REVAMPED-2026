@@ -1,0 +1,19 @@
+[
+  {
+    "date": "2026-06-16",
+    "endDate": "2026-06-19",
+    "title": "Workshop on Foundations of Ethical AI",
+    "venue": "IIIT Hyderabad, Gachibowli",
+    "description": "We are delighted to announce that IIT Hyderabad and IIIT Hyderabad are jointly organizing a 4-day workshop on Foundations of Ethical AI (FEAI) 2026, scheduled from 16th–19th June 2026 at IIIT Hyderabad, Gachibowli.",
+    "link": "/events/foundations-of-ethical-ai-2026",
+    "image": "/images/department/feai-2026.webp"
+  },
+  {
+    "date": "2025-01-31",
+    "endDate": "2025-02-01",
+    "title": "Ideathon AI Day 2K25",
+    "description": "We are excited to invite you to AI Day 2025, hosted by the Department of Artificial Intelligence, IIT Hyderabad. This year’s Ideathon is themed AI & X, offering you the chance to explore the endless possibilities of artificial intelligence and its intersection with diverse fields.",
+    "link": "/events/ideathon-ai-day-2025",
+    "image": "/images/department/ideathon-2025.webp"
+  }
+]

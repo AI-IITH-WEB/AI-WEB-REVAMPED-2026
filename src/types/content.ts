@@ -192,10 +192,22 @@ export interface Talk {
   photo?: string;
   venue?: string;
   abstract?: string;
+  /** Only for talks held before the sheet was introduced. */
+  host?: string;
+  /** Date as published, when its year is not stated. `date` then only sorts. */
+  dateText?: string;
+  link?: string;
+}
+
+export interface EventItem extends NewsItem {
+  /** Last day of an event that runs for several days. */
+  endDate?: string;
+  venue?: string;
 }
 
 export interface SheetData {
   news: NewsItem[];
   research: ResearchItem[];
+  events: EventItem[];
   talks: Talk[];
 }

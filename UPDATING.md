@@ -1,4 +1,4 @@
-# Updating News, Research and Talks
+# Updating News, Research, Events and Talks
 
 This guide is for anyone who keeps the home page up to date. You only need the
 Google Sheet. The website reads it every morning at about 9:00 AM.
@@ -11,7 +11,8 @@ Google Sheet. The website reads it every morning at about 9:00 AM.
 
 ## Add an Item
 
-1. Open the Google Sheet and choose the tab: **News**, **Research** or **Talks**.
+1. Open the Google Sheet and choose the tab: **News**, **Research**, **Events** or
+   **Talks**.
 2. Fill in a new row. The order of the rows does not matter.
 3. Type `yes` in the `show` column. Type `no` to hide an item without deleting it.
 4. It appears after the next morning update. To see it sooner, see
@@ -36,6 +37,17 @@ The home page shows the latest five. Every item stays in the News Archive.
 
 The same columns as News, and `authors` for the names of the authors. The home
 page shows the latest five.
+
+### Events
+
+For workshops, competitions and open days. Use the same columns as News, and:
+
+- `end_date`: the last day, for an event of several days. Otherwise leave it
+  empty.
+- `venue`: where it takes place.
+
+The home page shows the latest four. An event is marked "Upcoming" until its
+last day is over.
 
 ### Talks
 
@@ -105,20 +117,21 @@ Actions page, choose **Deploy to GitHub Pages** and then **Enable workflow**.
 
 This is done once.
 
-1. Create a Google Sheet with three tabs named **News**, **Research** and
-   **Talks**. For each tab, use **File > Import** with the matching file from
+1. Create a Google Sheet with four tabs named **News**, **Research**,
+   **Events** and **Talks**. For each tab, use **File > Import** with the matching file from
    the `sheet-template` folder. It contains the column names.
-2. Select the `date`, `start_time` and `end_time` columns and choose
+2. Select the `date`, `end_date`, `start_time` and `end_time` columns and choose
    **Format > Number > Plain text**.
 3. Choose **File > Share > Publish to web**. Choose the **News** tab and
    **Comma-separated values (.csv)**, then **Publish**. Copy the link. Repeat
-   for the other two tabs. Do not publish the entire document.
-4. Paste the three links into `sheets.config.json`:
+   for the other three tabs. Do not publish the entire document.
+4. Paste the four links into `sheets.config.json`:
 
    ```json
    {
      "news": "https://docs.google.com/...output=csv",
      "research": "https://docs.google.com/...output=csv",
+     "events": "https://docs.google.com/...output=csv",
      "talks": "https://docs.google.com/...output=csv"
    }
    ```

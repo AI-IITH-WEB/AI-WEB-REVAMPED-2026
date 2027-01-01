@@ -3,9 +3,12 @@ import { publicUrl } from "@/utils/links";
 /** Shared by the home page and the About the Department page. */
 const DepartmentText = ({
   missionHeading: Heading = "h3",
+  showPhoto = true,
 }: {
   /** Level of the mission heading, which depends on the page around it. */
   missionHeading?: "h2" | "h3";
+  /** The home page shows the photo in its banner instead. */
+  showPhoto?: boolean;
 }) => (
   <div className="space-y-5">
     <p>
@@ -29,15 +32,17 @@ const DepartmentText = ({
         demands of the country in the various subareas and applications of AI.
       </p>
     </blockquote>
-    <img
-      src={publicUrl("/images/iith-building-1600.webp")}
-      srcSet={`${publicUrl("/images/iith-building-800.webp")} 800w, ${publicUrl("/images/iith-building-1600.webp")} 1600w`}
-      sizes="(min-width: 808px) 768px, 100vw"
-      width="1600"
-      height="1067"
-      alt="Seven-storey academic building on the IIT Hyderabad campus, with a paved path and palm trees in front"
-      className="mx-auto h-auto w-full max-w-3xl rounded-md"
-    />
+    {showPhoto && (
+      <img
+        src={publicUrl("/images/iith-building-1600.webp")}
+        srcSet={`${publicUrl("/images/iith-building-800.webp")} 800w, ${publicUrl("/images/iith-building-1600.webp")} 1600w`}
+        sizes="(min-width: 808px) 768px, 100vw"
+        width="1600"
+        height="1067"
+        alt="Seven-storey academic building on the IIT Hyderabad campus, with a paved path and palm trees in front"
+        className="mx-auto h-auto w-full max-w-3xl rounded-md"
+      />
+    )}
   </div>
 );
 

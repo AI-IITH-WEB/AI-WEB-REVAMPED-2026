@@ -72,7 +72,8 @@ Sections, in order:
 2. News. Latest items first, with a link to the archive.
 3. Research highlights.
 4. Upcoming talks. Nearest date first.
-5. Recent talks. Latest first.
+5. Events. Latest first, with a link to all events.
+6. Recent talks. Latest first.
 
 Show News, Research highlights, Upcoming talks and Recent talks as cards in a two-column grid (one column on phones). News, Research and Recent talks show the latest five.
 
@@ -88,12 +89,13 @@ If a section has no entries, show a short "No items at present" message.
 
 ## 8. Data from Google Sheets
 
-One spreadsheet with three tabs. The first row holds these column names:
+One spreadsheet with four tabs. The first row holds these column names:
 
 | Tab | Columns |
 | --- | --- |
 | News | `date`, `title`, `description`, `link`, `image`, `show` |
 | Research | `date`, `title`, `description`, `authors`, `link`, `image`, `show` |
+| Events | `date`, `end_date`, `title`, `description`, `venue`, `link`, `image`, `show` |
 | Talks | `date`, `start_time`, `end_time`, `title`, `speaker`, `affiliation`, `photo`, `venue`, `abstract`, `show` |
 
 - Dates use YYYY-MM-DD. Times use 24-hour IST.

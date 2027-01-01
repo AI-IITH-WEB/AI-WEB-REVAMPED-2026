@@ -18,9 +18,7 @@
     },
     {
       "type": "list",
-      "items": [
-        "Weakly supervised object detection from aerial imagery"
-      ]
+      "items": ["Weakly supervised object detection from aerial imagery"]
     },
     {
       "type": "text",
@@ -28,10 +26,7 @@
     },
     {
       "type": "list",
-      "items": [
-        "Explainability of Vision Transformers",
-        "Facial scanning"
-      ]
+      "items": ["Explainability of Vision Transformers", "Facial scanning"]
     },
     {
       "type": "image",
@@ -95,11 +90,7 @@
     },
     {
       "type": "list",
-      "items": [
-        "Dr Konda Redddy M",
-        "Funding Agency: SERB",
-        "2023-2025"
-      ]
+      "items": ["Dr Konda Redddy M", "Funding Agency: SERB", "2023-2025"]
     },
     {
       "type": "h3",

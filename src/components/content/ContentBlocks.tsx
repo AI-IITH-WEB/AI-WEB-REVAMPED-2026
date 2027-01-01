@@ -2,12 +2,18 @@ import RichText from "@/components/common/RichText";
 import type { ContentBlock, ContentImage } from "@/types/content";
 import { publicUrl } from "@/utils/links";
 
+/** Tallest a picture may be, in pixels. */
+const MAX_HEIGHT = 512;
+
 const Picture = ({
   image,
   className,
+  width,
 }: {
   image: ContentImage;
   className: string;
+  /** Known before loading, so that the text below does not move. */
+  width?: number;
 }) => (
   <img
     src={publicUrl(image.src)}
@@ -15,6 +21,7 @@ const Picture = ({
     width={image.width}
     height={image.height}
     loading="lazy"
+    style={width ? { width } : undefined}
     className={className}
   />
 );
@@ -58,7 +65,10 @@ const Block = ({ block }: { block: ContentBlock }) => {
       return (
         <Picture
           image={block}
-          className="h-auto max-h-[32rem] w-auto max-w-full rounded-md border border-line"
+          width={Math.round(
+            block.width * Math.min(1, MAX_HEIGHT / block.height),
+          )}
+          className="h-auto max-w-full rounded-md border border-line"
         />
       );
     case "gallery":

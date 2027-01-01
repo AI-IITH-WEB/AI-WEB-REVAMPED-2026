@@ -1,6 +1,7 @@
 import { type RefObject, useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ChevronIcon } from "@/components/common/Icons";
+import { slug } from "@/utils/links";
 
 interface Entry {
   id: string;
@@ -10,12 +11,6 @@ interface Entry {
 
 /** Shorter pages do not need an index. */
 const MIN_ENTRIES = 3;
-
-const slug = (text: string) =>
-  text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
 
 /** Lists the headings, giving an id to those that cannot be linked to yet. */
 function readHeadings(content: HTMLElement): Entry[] {
@@ -84,7 +79,7 @@ interface PageIndexProps {
 /** Index of the page's headings: a side column, or a menu on small screens. */
 const PageIndex = ({ contentRef }: PageIndexProps) => {
   const { hash } = useLocation();
-  const [entries, setEntries] = useState<Entry[]>([]);
+  const [entries, setEntries] = useState<Entry[] | null>(null);
   const [activeId, setActiveId] = useState<string>();
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -98,7 +93,7 @@ const PageIndex = ({ contentRef }: PageIndexProps) => {
     const update = () => {
       frame = 0;
       const next = readHeadings(content);
-      setEntries((old) => (sameEntries(old, next) ? old : next));
+      setEntries((old) => (old && sameEntries(old, next) ? old : next));
 
       const line =
         parseFloat(getComputedStyle(document.documentElement).fontSize) * 2 +
@@ -145,6 +140,11 @@ const PageIndex = ({ contentRef }: PageIndexProps) => {
     };
   }, [contentRef, hash]);
 
+  // Holds the space until the headings are read, so the text does not move
+  // after a #link has been scrolled to.
+  if (!entries) {
+    return <div aria-hidden="true" className="h-[2.875rem] w-60 shrink-0" />;
+  }
   if (entries.length < MIN_ENTRIES) return null;
 
   return (

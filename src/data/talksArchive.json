@@ -1,0 +1,43 @@
+[
+  {
+    "date": "2025-05-21",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "title": "Challenges in Long-Horizon Open-Ended Learning",
+    "speaker": "Dr. Vihang Patil",
+    "venue": "A-LH2",
+    "abstract": "Long-horizon, open-ended learning remains one of the core challenges in scaling intelligent systems. As agents operate over extended timescales and across diverse environments, they must reason over delayed consequences, assign credit effectively, and model complex, multimodal trajectories. In this talk, we focus on two central challenges: (1) credit assignment in reinforcement learning under delayed reward and long-horizon conditions, and (2) using sub-quadratic complexity models for efficient generative modelling. (Spoiler: We don’t need transformers!)",
+    "link": "/events/long-horizon-open-ended-learning"
+  },
+  {
+    "date": "2024-03-02",
+    "startTime": "13:00",
+    "endTime": "14:30",
+    "title": "Balancing Skepticism and Innovation: The Intersection of Entrepreneurship and AI",
+    "speaker": "Omkar Patil",
+    "host": "Dr. Shantanu Desai",
+    "abstract": "In this talk, we will explore the dynamic and often challenging space where the fast-evolving field of artificial intelligence (AI) meets the entrepreneurial spirit. In a world where AI technologies are reshaping industries, creating new markets, and altering societal norms, entrepreneurs are at the forefront, navigating these changes to innovate, disrupt, and build the future. This talk aims to delve into how entrepreneurs can maintain a healthy skepticism towards the hype surrounding AI, critically assess the ethical implications of their ventures, and ensure that their innovations contribute positively to society.\nThe session will be divided into four different sections:\n• The Current Landscape of AI in Entrepreneurship\n• Innovation vs Hype\n• Ethical Considerations and Societal Impact\n• Balancing Skepticism with Innovation\nThe session will incorporate case studies, interactive discussions, and Q&A segments to engage the audience and foster a deeper understanding of the complexities at the intersection of entrepreneurship and AI.",
+    "link": "/events/entrepreneurship-and-ai",
+    "dateText": "Tuesday, March 2 · 13:00 – 14:30"
+  },
+  {
+    "date": "2024-02-17",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "title": "Overview of AI Adoption in Industry – Case Studies & Approach",
+    "speaker": "Surendra Tipparaju",
+    "host": "Dr. Maunendra Sankar Desarkar",
+    "abstract": "Artificial intelligence (AI) is transforming various sectors of the economy, from manufacturing to healthcare, by enhancing productivity, efficiency, and innovation. However, adopting AI in industry is not a straightforward process, as it involves various challenges and opportunities. In this session, we will present an overview of the current state of AI adoption in industry. Will also share some best practices and lessons. Finally, we will discuss a approach for AI adoption in industry, covering the key steps and factors to consider. The session is intended for anyone who is interested in learning more about how AI is being used in industry, and what are the main challenges and opportunities. The session will provide insights and recommendations for both AI practitioners and decision-makers, as well as researchers and educators who want to understand the real-world applications and implications of AI. The session will also include a Q&A session, where the attendees can interact with the speakers and ask questions.",
+    "link": "/events/ai-adoption-in-industry"
+  },
+  {
+    "date": "2024-02-01",
+    "startTime": "12:30",
+    "endTime": "13:30",
+    "title": "Building Useful Robots – from Industry to House-hold",
+    "speaker": "Dr. Chayan Sarkar",
+    "host": "Dr. Rekha Raja",
+    "abstract": "A robot is a system of systems. The early view of robots talks about a mechanical man. The idea is to build a system that can work like a human and help us in daily life. A robot as a coworker or a cohabitant is becoming mainstream day-by-day with the development of low-cost sophisticated hardware. However, an accompanying software stack that can aid the usability of the robotic hardware remains the bottleneck of the process, especially if the robot is not dedicated to a single job. Programming a multi-purpose robot requires an on the fly mission scheduling capability that involves task identification and plan generation. This talk would share some of the real life challenges faced in building a robot that is deployable.",
+    "link": "/events/building-useful-robots"
+  }
+]

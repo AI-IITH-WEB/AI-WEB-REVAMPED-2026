@@ -1,14 +1,12 @@
-const format = (options: Intl.DateTimeFormatOptions) =>
-  new Intl.DateTimeFormat("en-IN", { ...options, timeZone: "UTC" });
+const format = (options: Intl.DateTimeFormatOptions, locale = "en-IN") =>
+  new Intl.DateTimeFormat(locale, { ...options, timeZone: "UTC" });
 
 const day = format({ day: "numeric", month: "short", year: "numeric" });
 const month = format({ month: "short", year: "numeric" });
-const weekday = format({
-  weekday: "long",
-  day: "numeric",
-  month: "long",
-  year: "numeric",
-});
+const weekday = format(
+  { weekday: "long", day: "numeric", month: "long", year: "numeric" },
+  "en-GB",
+);
 
 /** "2026-12-31" becomes "31 Dec 2026"; "2022-10" becomes "Oct 2022". */
 export const formatDate = (date: string) =>

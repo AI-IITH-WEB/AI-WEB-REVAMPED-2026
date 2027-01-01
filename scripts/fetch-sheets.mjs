@@ -1,5 +1,5 @@
 /**
- * Reads the News, Research and Talks tabs of the Google Sheet, checks every
+ * Reads the News, Research, Events and Talks tabs of the Google Sheet, checks every
  * row, downloads the pictures and writes src/data/sheets.json.
  *
  * Nothing is written unless everything is correct. On any problem the script
@@ -37,6 +37,21 @@ const TABS = {
       "title",
       "description",
       "authors",
+      "link",
+      "image",
+      "show",
+    ],
+    required: ["date", "title"],
+    picture: "image",
+  },
+  events: {
+    name: "Events",
+    columns: [
+      "date",
+      "end_date",
+      "title",
+      "description",
+      "venue",
       "link",
       "image",
       "show",
@@ -149,6 +164,11 @@ function checkRow(tab, row, where) {
   }
   if (row.date && !isDate(row.date)) {
     report(`the date "${row.date}" must look like 2027-01-31.`);
+  }
+  if (row.end_date && !isDate(row.end_date)) {
+    report(`"end_date" is "${row.end_date}" but must look like 2027-01-31.`);
+  } else if (row.end_date && row.end_date < row.date) {
+    report(`"end_date" must not be before "date".`);
   }
   for (const column of ["start_time", "end_time"]) {
     if (!row[column]) continue;
@@ -286,7 +306,16 @@ async function main() {
                 venue: row.venue,
                 abstract: row.abstract,
               }
-            : { date, title, description, authors, link, image },
+            : {
+                date,
+                endDate: row.end_date,
+                title,
+                description,
+                authors,
+                venue: row.venue,
+                link,
+                image,
+              },
         ),
       );
     }

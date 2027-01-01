@@ -133,7 +133,7 @@ a {
   h3,
   h4,
   h5 {
-    @apply font-bold leading-snug text-primary;
+    @apply text-left font-bold leading-snug text-primary;
     overflow-wrap: break-word;
   }
 
