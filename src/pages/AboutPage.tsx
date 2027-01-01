@@ -64,7 +64,7 @@ const AboutPage = () => {
 
       <Section id="message-hod" title="Message from the Head" tinted>
         <div className="grid gap-8 md:grid-cols-[14rem_1fr] md:gap-12">
-          <div>
+          <div className="person">
             <Portrait
               src="/images/people/soumya-jana.webp"
               name="Soumya Jana"

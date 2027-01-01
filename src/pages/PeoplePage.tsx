@@ -28,26 +28,30 @@ const PeoplePage = () => {
       </Section>
 
       <Section id="staff" title="Department staff" tinted>
-        <ul className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
-          {staff.map((member) => (
-            <li key={member.id} id={member.id} className="flex min-w-0 gap-4">
-              <div className="w-24 shrink-0">
+        <ul className="grid grid-cols-2 gap-x-5 gap-y-12 sm:grid-cols-3 sm:gap-x-8 lg:grid-cols-4">
+          {staff.map((member) => {
+            const [mailbox, domain] = member.email.split("@");
+            return (
+              <li
+                key={member.id}
+                id={member.id}
+                className="person min-w-0 [overflow-wrap:anywhere]"
+              >
                 <Portrait src={member.image} name={member.name} />
-              </div>
-              <div className="min-w-0">
-                <h3 className="text-lg font-semibold leading-snug">
+                <h3 className="mt-4 text-lg font-semibold leading-snug">
                   {member.name}
                 </h3>
                 <p className="text-muted">{member.role}</p>
                 <a
                   href={`mailto:${member.email}`}
-                  className="text-link mt-1 inline-block [overflow-wrap:anywhere] text-[0.9375rem]"
+                  className="text-link mt-1 inline-block text-[0.9375rem]"
                 >
-                  {member.email}
+                  {mailbox}
+                  <wbr />@{domain}
                 </a>
-              </div>
-            </li>
-          ))}
+              </li>
+            );
+          })}
         </ul>
       </Section>
 

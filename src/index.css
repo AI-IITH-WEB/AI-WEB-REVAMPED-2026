@@ -14,6 +14,11 @@
   --color-tint: #f6f6f3;
   --color-surface: #ffffff;
 
+  --shadow-frame:
+    0 1px 2px rgb(26 29 77 / 0.1), 0 10px 24px -8px rgb(26 29 77 / 0.28);
+  --shadow-frame-raised:
+    0 2px 4px rgb(26 29 77 / 0.12), 0 20px 36px -10px rgb(26 29 77 / 0.42);
+
   --font-heading:
     Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
 
@@ -102,6 +107,39 @@ a {
 
   .field {
     @apply min-h-11 w-full rounded border border-muted bg-surface px-3 py-2 text-base text-ink placeholder:text-muted;
+  }
+
+  /* A mounted photograph: white mat, fine inner line and a soft shadow. */
+  .portrait-frame {
+    @apply w-full rounded-md border border-line bg-surface p-2 transition-shadow duration-300 sm:p-2.5;
+    box-shadow: var(--shadow-frame);
+  }
+
+  .portrait-window {
+    @apply relative aspect-[46/51] overflow-hidden rounded-sm bg-tint;
+  }
+
+  /* Drawn over the photo so pale backgrounds still have a clear edge. */
+  .portrait-window::after {
+    @apply pointer-events-none absolute inset-0 rounded-sm border transition-colors duration-300;
+    border-color: rgb(38 42 107 / 0.35);
+    content: "";
+  }
+
+  .portrait-photo {
+    @apply h-full w-full object-cover transition-transform duration-500 ease-out;
+  }
+
+  .person:hover .portrait-frame {
+    box-shadow: var(--shadow-frame-raised);
+  }
+
+  .person:hover .portrait-window::after {
+    @apply border-accent;
+  }
+
+  .person:hover .portrait-photo {
+    transform: scale(1.04);
   }
 
   .prose-list {

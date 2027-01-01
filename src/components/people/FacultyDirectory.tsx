@@ -5,9 +5,9 @@ import { faculty, facultyGroups } from "@/data/people";
 import type { FacultyMember } from "@/types/content";
 
 const FacultyCard = ({ member }: { member: FacultyMember }) => (
-  <li id={member.id} className="min-w-0 [overflow-wrap:anywhere]">
+  <li id={member.id} className="person min-w-0 [overflow-wrap:anywhere]">
     <Portrait src={member.image} name={member.name} />
-    <h4 className="mt-3 text-lg font-semibold leading-snug">
+    <h4 className="mt-4 text-lg font-semibold leading-snug">
       {member.profileUrl ? (
         <SmartLink href={member.profileUrl}>{member.name}</SmartLink>
       ) : (
@@ -63,7 +63,7 @@ const FacultyDirectory = () => {
             <h3 className="border-b border-line pb-2 font-serif text-2xl font-bold text-primary">
               {group.title}
             </h3>
-            <ul className="mt-6 grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-3 sm:gap-x-8 lg:grid-cols-4">
+            <ul className="mt-6 grid grid-cols-2 gap-x-5 gap-y-12 sm:grid-cols-3 sm:gap-x-8 lg:grid-cols-4">
               {members.map((member) => (
                 <FacultyCard key={member.id} member={member} />
               ))}
