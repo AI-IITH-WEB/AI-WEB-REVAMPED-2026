@@ -1,4 +1,5 @@
 import { useState } from "react";
+import FilterField from "@/components/common/FilterField";
 import Portrait from "@/components/common/Portrait";
 import SmartLink from "@/components/common/SmartLink";
 import { faculty, facultyGroups } from "@/data/people";
@@ -35,25 +36,17 @@ const FacultyDirectory = () => {
 
   return (
     <>
-      <div className="max-w-md">
-        <label htmlFor="faculty-filter" className="font-semibold">
-          Find faculty by name or research interest
-        </label>
-        <input
-          id="faculty-filter"
-          type="search"
-          autoComplete="off"
-          maxLength={100}
-          value={query}
-          onChange={(event) => setQuery(event.target.value)}
-          className="field mt-2"
-        />
-        <p role="status" className="mt-2 text-sm text-muted">
-          {matches.length > 0
+      <FilterField
+        id="faculty-filter"
+        label="Find faculty by name or research interest"
+        value={query}
+        onChange={setQuery}
+        status={
+          matches.length > 0
             ? `Showing ${matches.length} of ${faculty.length} faculty members`
-            : "No faculty match. Try a broader topic, such as “learning”."}
-        </p>
-      </div>
+            : "No faculty match. Try a broader topic, such as “learning”."
+        }
+      />
 
       {facultyGroups.map((group) => {
         const members = matches.filter((member) => member.group === group.id);

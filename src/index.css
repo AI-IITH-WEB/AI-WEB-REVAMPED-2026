@@ -49,6 +49,11 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Slant titles even when the system font has no italic of its own. */
+cite {
+  font-synthesis: style;
+}
+
 body {
   margin: 0;
   min-width: 320px;

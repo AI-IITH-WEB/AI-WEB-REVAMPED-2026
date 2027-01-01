@@ -1,4 +1,5 @@
 import { committees, responsibilities } from "@/data/committees";
+import { courseAnchor, courseContents } from "@/data/courseContents";
 import { faculty, staff } from "@/data/people";
 import { curricula } from "@/data/programs";
 import { existingSiteLinks, navigation } from "@/data/site";
@@ -30,6 +31,14 @@ const people: SearchEntry[] = [
     href: `/people#${member.id}`,
   })),
 ];
+
+const contents: SearchEntry[] = courseContents.flatMap((group) =>
+  group.courses.map((course) => ({
+    title: `${course.code} ${course.name}`,
+    detail: "Course contents",
+    href: `/programs#${courseAnchor(course)}`,
+  })),
+);
 
 /** One entry per course; the first curriculum that lists it wins. */
 const courses: SearchEntry[] = [
@@ -67,7 +76,14 @@ const existingSite: SearchEntry[] = existingSiteLinks.map((link) => ({
   href: link.href,
 }));
 
-const index = [...pages, ...people, ...roles, ...existingSite, ...courses];
+const index = [
+  ...pages,
+  ...people,
+  ...roles,
+  ...existingSite,
+  ...contents,
+  ...courses,
+];
 
 /** Returns entries containing every word of the query, title matches first. */
 export function searchSite(query: string, limit = 20): SearchEntry[] {

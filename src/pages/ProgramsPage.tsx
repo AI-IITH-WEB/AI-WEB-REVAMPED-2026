@@ -1,6 +1,7 @@
 import PageHeader from "@/components/common/PageHeader";
 import Section from "@/components/common/Section";
 import SmartLink from "@/components/common/SmartLink";
+import CourseContents from "@/components/program/CourseContents";
 import CurriculumBrowser from "@/components/program/CurriculumBrowser";
 import TimetableBrowser from "@/components/program/TimetableBrowser";
 import { courseAreas, programmes, programResources } from "@/data/programs";
@@ -10,7 +11,7 @@ import { usePageMeta } from "@/hooks/usePageMeta";
 const ProgramsPage = () => {
   usePageMeta(
     "Programs",
-    "B.Tech, M.Tech and PhD programs in Artificial Intelligence at IIT Hyderabad, with semester-wise curricula, electives and the weekly timetable.",
+    "B.Tech, M.Tech and PhD programs in Artificial Intelligence at IIT Hyderabad, with semester-wise curricula, course contents and the weekly timetable.",
     "/programs",
   );
 
@@ -82,7 +83,17 @@ const ProgramsPage = () => {
         <TimetableBrowser />
       </Section>
 
-      <Section id="course-areas" title="Course areas">
+      <Section
+        id="course-contents"
+        title="Course contents"
+        intro={
+          <p>Topics and suggested references. Select a course to open it.</p>
+        }
+      >
+        <CourseContents />
+      </Section>
+
+      <Section id="course-areas" title="Course areas" tinted>
         <div className="gap-10 sm:columns-2 lg:columns-3">
           {courseAreas.map((area) => (
             <div key={area.title} className="mb-8 break-inside-avoid">
@@ -97,7 +108,7 @@ const ProgramsPage = () => {
         </div>
       </Section>
 
-      <Section id="resources" title="Resources" tinted>
+      <Section id="resources" title="Resources">
         <ul className="space-y-3">
           {programResources.map((resource) => (
             <li key={resource.href}>

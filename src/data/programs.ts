@@ -119,10 +119,6 @@ export const courseAreas: { title: string; courses: string[] }[] = [
 
 export const programResources: LinkItem[] = [
   {
-    label: "Course contents",
-    href: `${SITE_ORIGIN}/courses-draft/index.html`,
-  },
-  {
     label: "Department brochure 2025 (PDF)",
     href: `${SITE_ORIGIN}/wp-content/uploads/2025/01/AI_DepartmentBrochure-2025-v3.pdf`,
   },

@@ -115,3 +115,20 @@ export interface TimetableGroup {
   title: string;
   courses: TimetableCourse[];
 }
+
+export interface CourseContent {
+  code: string;
+  name: string;
+  /** Who the course is meant for, as published. */
+  audience: string;
+  /** Topics separated by semicolons are shown as a list. */
+  contents: { title?: string; text: string }[];
+  /** Book and article titles are wrapped in *asterisks*. */
+  references?: { title?: string; items: string[] }[];
+}
+
+export interface CourseContentGroup {
+  id: string;
+  title: string;
+  courses: CourseContent[];
+}
