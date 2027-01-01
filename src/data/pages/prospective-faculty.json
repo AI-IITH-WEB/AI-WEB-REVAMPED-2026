@@ -1,0 +1,145 @@
+{
+  "title": "Prospective Faculty",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Current Cycle"
+    },
+    {
+      "type": "text",
+      "text": "We invite all eligible candidates to apply to join the Department of Artificial Intelligence as faculty members. Applications for faculty positions are open till 31st October, 5:30 pm. Joining members will receive a seed grant of INR 1 Cr to support their research. Faculty members may also obtain an affiliation with another department at IITH, aligned with their UG background. Additionally, each new faculty member will be eligible to recruit 2 PhD students funded by MoE within one year of joining. While the advertisement lists certain focus areas, the recruitment is open to exceptional applicants across all areas at the intersection of AI and ML"
+    },
+    {
+      "type": "text",
+      "text": "[Application Portal](https://faculty.recruitment.iith.ac.in/)"
+    },
+    {
+      "type": "text",
+      "text": "The Department of Artificial Intelligence at IIT Hyderabad invites applications from exceptional individuals with outstanding academic credentials and research expertise in any field of AI, including the intersection of AI with other disciplines, to join our faculty team. We seek candidates with a PhD in the area of AI and its applications to various fields. They should have a strong academic background in any area of science and engineering, but require an outstanding publication record in any area of AI and its applications."
+    },
+    {
+      "type": "text",
+      "text": "As India’s first dedicated AI department offering a BTech in AI program, we are committed to building a world-class faculty community that drives innovation and excellence in artificial intelligence education and research."
+    },
+    {
+      "type": "h2",
+      "text": "Qualifications and Requirements"
+    },
+    {
+      "type": "text",
+      "text": "Please see [https://www.iith.ac.in/careers/#faculty](https://www.iith.ac.in/careers/#faculty) for more specific eligibility criteria, application form and other guidelines. In addition to the application form, your application package must consist of the following:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Your latest CV which includes contact details of at least 3 referees. It should also contain details about student guidance (at masters and doctoral levels), sponsored projects or other funding obtained as PI or co-PI and post-PhD research experience and other research related activities.",
+        "List of publications along with DOI links to each publication. It is encouraged that additional information for each publication such as link to Scopus /Google Scholar profile, impact factor, core ranking, citations for each publication etc., is provided.",
+        "Teaching statement highlighting new courses that you wish to propose as well as which existing courses at UG and PG level (please see our current curriculum) you will be willing to teach.",
+        "Research statement which should contain your immediate and long term research goals",
+        "Copies of 3 of your recent publications with yourself as a key contributor that you consider highlights your research aptitude in the best manner."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "IIT Hyderabad invites applications from Indian nationals including Persons of Indian Origins (PIOs) and Overseas Citizens of India (OCIs), and Foreign Nationals to the posts of Assistant Professor (Grade-II), Assistant Professor (Grade-I), Associate Professor and Professor from exceptionally bright and highly motivated candidates with an established record of independent, high quality research and commitment to teaching in areas related to Artificial Intelligence (AI). Foreign national here means a person who does not have either an Indian passport, or a PIO/OCI card. Foreign nationals can be offered contractual appointments for up to five years. The appointment can be renewed thereafter. Applications at any rank and of any demographic will be considered, although female candidates are particularly encouraged to apply."
+    },
+    {
+      "type": "h2",
+      "text": "Application and Selection Process"
+    },
+    {
+      "type": "text",
+      "text": "Application package has to be submitted online on the Application Portal at [https://faculty.recruitment.iith.ac.in/](https://faculty.recruitment.iith.ac.in/). You may also fill the form linked below to join a mailing list to be notified whenever a new position in the department is advertised."
+    },
+    {
+      "type": "text",
+      "text": "[Join Mailing List](https://docs.google.com/forms/d/e/1FAIpQLScT5Avrs9VKcCD9m9hZF4SZjEDQSm3xgklugRR1ndMSD-Njgg/viewform?usp=preview)"
+    },
+    {
+      "type": "text",
+      "text": "The selection process comprises two stages. In the first stage, candidates deliver a research presentation at the departmental level. In the subsequent stage, shortlisted candidates present a teaching demonstration, deliver a research seminar, and participate in a face-to-face interview with the Director of IIT Hyderabad, all conducted in the presence of a designated selection committee. Further details on the selection process are presented in the following paragraphs."
+    },
+    {
+      "type": "h3",
+      "text": "Round 1"
+    },
+    {
+      "type": "text",
+      "text": "Following the initial screening of applications, shortlisted candidates will be invited to deliver a department-level research presentation, typically lasting between 45 to 60 minutes, followed by a Q&A session. This presentation will typically be attended by faculty members and students of the department."
+    },
+    {
+      "type": "text",
+      "text": "In the research presentation, candidates are expected to discuss in detail one of their most recent research works, comprehensively covering all technical aspects and explicitly highlighting their original contributions. Additionally, candidates are expected to outline their current and planned research directions, explicitly articulating the relevance, significance, and potential impact of the research questions they aim to address. Candidates are also encouraged to discuss their strategies or plans for securing research funding, particularly in relation to their ongoing or proposed research agenda."
+    },
+    {
+      "type": "text",
+      "text": "Evaluation at this stage will focus on several key criteria: clarity of the candidate’s presentation, alignment of their research interests with the strategic objectives of the department, and the relevance of their research topics to contemporary advancements in AI and ML. A critical aspect of the evaluation will be the candidate’s preparedness to mentor students immediately upon appointment; specifically, the committee will assess the nature of research problems the candidate would be able to assign and supervise effectively. Prior mentoring experience acquired during PhD/postdoc will be considered an additional advantage, serving as an indicative basis for this evaluation."
+    },
+    {
+      "type": "h3",
+      "text": "Round 2"
+    },
+    {
+      "type": "text",
+      "text": "Following a careful evaluation in Round 1, select candidates will be invited to participate in Round 2. This round consists of a teaching demonstration, a research presentation, and an in-person interview with the Director."
+    },
+    {
+      "type": "text",
+      "text": "In the teaching demonstration, candidates are expected to deliver a lecture of approximately 30 minutes on a topic of their choice, pitched at a level accessible to second-year undergraduate students. The teaching demonstration is typically attended by departmental faculty members and a select group of Masters and PhD students. Candidates may be asked questions designed to assess their fundamental and foundational understanding of the chosen subject. Evaluation criteria for this round include clarity in teaching, the candidate’s readiness to thoroughly engage with the questions and provide comprehensive explanations, and their ability to naturally guide and enrich the discussions based on audience interactions."
+    },
+    {
+      "type": "text",
+      "text": "Following the teaching demonstration, candidates will be invited to deliver a research presentation, typically lasting between 45 to 60 minutes, followed by a Q&A session. While candidates are encouraged to retain and comprehensively cover the information from their Round 1 presentation, the key difference in this round lies in the expectation that candidates explicitly discuss their teaching interests. They should clearly specify the courses they are comfortable teaching at the undergraduate, postgraduate, and PhD levels, aligned with the department’s curriculum. Additionally, candidates are encouraged to suggest potential new courses they would be willing to develop and offer. If asked about any subject or course, candidates should be able to identify and elaborate upon specific topics within that course that they are confident to teach effectively. Given that teaching is among the most pressing priorities at IITs, candidates are expected to demonstrate excellence and rigor in teaching standards. Evaluation in this round will primarily focus on the clarity and depth of the research presentation, the candidate’s ability to convincingly justify the scope and significance of their research questions, and their understanding of available funding opportunities relevant to their research domain, along with plans for leveraging such funding to support their work."
+    },
+    {
+      "type": "text",
+      "text": "Following the research presentation, candidates will be invited for an in-person interview conducted by the Director, the Head of the Department, and distinguished members of the selection committee. During this interview, after a concise overview of their research directions and interests, candidates may be asked about their willingness to join the institute, as well as their anticipated date of joining, should an offer be extended."
+    },
+    {
+      "type": "text",
+      "text": "At IIT Hyderabad, all faculty function collaboratively within a culture distinguished by openness, transparency, and minimal hierarchy. In alignment with this ethos, candidates are strongly encouraged to communicate openly and transparently regarding their interests in joining the department/institute, and to disclose any parallel offers they may be considering at the time of the interview. Contrary to the common perception that sharing such information might adversely impact a candidate’s selection prospects, candidness in this regard is highly appreciated. It facilitates the department in efficiently directing its efforts towards recruiting colleagues whose vision and research interests resonate closely with the department’s objectives. We look forward to engaging with candidates who are genuinely enthusiastic about actively contributing to the continued growth and success of IIT Hyderabad."
+    },
+    {
+      "type": "h2",
+      "text": "Why Join AI@IITH"
+    },
+    {
+      "type": "text",
+      "text": "As a faculty member, you will join a dynamic community of scholars dedicated to shaping the future of artificial intelligence. Our department’s pioneering status as India’s first dedicated AI department provides unique opportunities to influence the development of AI education and research in the country. You can read more about the department at [About](/about)"
+    },
+    {
+      "type": "text",
+      "text": "We provide an exceptional research environment with state-of-the-art infrastructure supporting advanced AI research across diverse domains. You can read more about it here: [Infrastructure](/infrastructure)"
+    },
+    {
+      "type": "text",
+      "text": "Our faculty benefit from strong industry partnerships, government funding opportunities, and international collaboration programs that enhance research impact and provide diverse funding sources for ambitious research projects."
+    },
+    {
+      "type": "h2",
+      "text": "Contact"
+    },
+    {
+      "type": "text",
+      "text": "If there are any questions, do not hesitate to contact members of our faculty search committee at [facsearch@ai.iith.ac.in](mailto:facsearch@ai.iith.ac.in) (or [head@ai.iith.ac.in](mailto:head@ai.iith.ac.in)). If you would like to visit the department, please let us know. After initial scrutiny, the department will be pleased to invite you and cover local hospitality."
+    },
+    {
+      "type": "text",
+      "text": "Faculty Search Committee (FSC):"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dr. Maunendra Sankar Desarkar",
+        "Prof. Sumohana S. Channappayya",
+        "Dr. Vineeth N Balasubramanian",
+        "Dr. K Sri Rama Murty",
+        "Dr. Ganesh Ghalme",
+        "Dr. P. N. Karthik",
+        "Dr. Aditya Siripuram",
+        "Dr. Konda Reddy Mopuri",
+        "Dr. Srijith P. K."
+      ]
+    }
+  ]
+}

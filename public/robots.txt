@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ai.iith.ac.in/sitemap.xml
+Sitemap: https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/sitemap.xml

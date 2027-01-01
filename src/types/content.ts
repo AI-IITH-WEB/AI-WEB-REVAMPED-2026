@@ -6,9 +6,14 @@ export interface LinkItem {
   href: string;
 }
 
-export interface NavItem {
+export interface PageLink {
   title: string;
   path: string;
+}
+
+export interface NavItem extends PageLink {
+  /** Sub-pages, shown as a menu in the header. */
+  children?: PageLink[];
   sections: { id: string; title: string }[];
 }
 
@@ -131,4 +136,66 @@ export interface CourseContentGroup {
   id: string;
   title: string;
   courses: CourseContent[];
+}
+
+/** Text may contain links written as [label](address). */
+export type ContentBlock =
+  | { type: "h2" | "h3" | "h4" | "text"; text: string }
+  | { type: "list"; items: string[] }
+  | { type: "facts"; items: { label: string; value: string }[] }
+  | ({ type: "image" } & ContentImage)
+  | { type: "gallery"; images: ContentImage[] };
+
+export interface ContentImage {
+  /** Path from the `public` folder. */
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+
+export interface PageContent {
+  title: string;
+  intro?: string;
+  blocks: ContentBlock[];
+}
+
+/** News published before the Google Sheet was introduced. */
+export interface ArchivedNews {
+  /** YYYY-MM-DD, or YYYY-MM where no day was published. */
+  date: string;
+  text: string[];
+  items?: string[];
+}
+
+/** Rows of the Google Sheet, as written by `scripts/fetch-sheets.mjs`. */
+export interface NewsItem {
+  date: string;
+  title: string;
+  description?: string;
+  link?: string;
+  image?: string;
+}
+
+export interface ResearchItem extends NewsItem {
+  authors?: string;
+}
+
+export interface Talk {
+  date: string;
+  /** 24-hour IST, HH:MM. */
+  startTime: string;
+  endTime: string;
+  title: string;
+  speaker: string;
+  affiliation?: string;
+  photo?: string;
+  venue?: string;
+  abstract?: string;
+}
+
+export interface SheetData {
+  news: NewsItem[];
+  research: ResearchItem[];
+  talks: Talk[];
 }

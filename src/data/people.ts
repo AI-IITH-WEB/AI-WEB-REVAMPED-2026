@@ -6,11 +6,11 @@ export const faculty = facultyData as FacultyMember[];
 export const facultyGroups: { id: FacultyGroup; title: string }[] = [
   {
     id: "leadership",
-    title: "Head of the Department and distinguished faculty",
+    title: "Head of the Department and Distinguished Faculty",
   },
-  { id: "core", title: "Core faculty" },
-  { id: "affiliated", title: "Affiliated faculty from other departments" },
-  { id: "adjunct", title: "Adjunct faculty" },
+  { id: "core", title: "Core Faculty" },
+  { id: "affiliated", title: "Affiliated Faculty from Other Departments" },
+  { id: "adjunct", title: "Adjunct Faculty" },
 ];
 
 export const staff: StaffMember[] = [

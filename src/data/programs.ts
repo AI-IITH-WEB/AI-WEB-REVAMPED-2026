@@ -1,6 +1,5 @@
 import type { Curriculum, LinkItem, Programme } from "@/types/content";
 import curriculaData from "./curricula.json";
-import { SITE_ORIGIN } from "./site";
 
 export const curricula = curriculaData as Curriculum[];
 
@@ -120,6 +119,6 @@ export const courseAreas: { title: string; courses: string[] }[] = [
 export const programResources: LinkItem[] = [
   {
     label: "Department brochure 2025 (PDF)",
-    href: `${SITE_ORIGIN}/wp-content/uploads/2025/01/AI_DepartmentBrochure-2025-v3.pdf`,
+    href: "/documents/AI_DepartmentBrochure-2025-v3.pdf",
   },
 ];

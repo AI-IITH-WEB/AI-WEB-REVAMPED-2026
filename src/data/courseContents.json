@@ -1,7 +1,7 @@
 [
   {
     "id": "core",
-    "title": "Core courses",
+    "title": "Core Courses",
     "courses": [
       {
         "code": "AI1000",
@@ -22,7 +22,7 @@
             "text": "This course provides a high-level overview of the foundational principles that drive AI-based technologies."
           },
           {
-            "title": "Topics covered",
+            "title": "Topics Covered",
             "text": "Concepts of Modelling, Inference, and Learning; Linear and Nonlinear Models; Supervised and Unsupervised Learning; Classification; Regression; Multi-Layer Perceptrons; Support Vector Machines (SVMs); State-Based Models; Markov Decision Processes; Games; Bayesian Networks; Constraint Satisfaction; Logic; and Example Applications."
           }
         ]
@@ -479,7 +479,7 @@
             "text": "Online classification, regret minimization, prediction with expert advice, minimax regret, discounted regret, follow the best expert strategy, tight regret bounds for specific class of loss functions, randomized prediction, calibration, prediction with limited feedback."
           },
           {
-            "title": "Bandit learning",
+            "title": "Bandit Learning",
             "text": "stochastic and adversarial multi-armed bandit settings, EXP3/EXP4 algorithms and their variants, UCB1 and its variants, Thompson Sampling and contextual bandits."
           },
           {
@@ -712,7 +712,7 @@
         "audience": "PhD",
         "contents": [
           {
-            "title": "Background material",
+            "title": "Background Material",
             "text": "Introduction to probability and stochastic processes; Markov processes."
           },
           {

@@ -48,7 +48,7 @@ export const committees: Committee[] = [
 /** Individual responsibilities, grouped for scanning. */
 export const responsibilities: { title: string; roles: Committee[] }[] = [
   {
-    title: "Students and faculty advisors (FA)",
+    title: "Students and Faculty Advisors (FA)",
     roles: [
       { name: "FA B.Tech 2023", members: people("Dr. Konda Reddy") },
       { name: "FA B.Tech 2024", members: people("Dr. Karthik P N") },
@@ -70,7 +70,7 @@ export const responsibilities: { title: string; roles: Committee[] }[] = [
     ],
   },
   {
-    title: "Admissions and outreach",
+    title: "Admissions and Outreach",
     roles: [
       {
         name: "M.Tech Admissions",
@@ -87,7 +87,7 @@ export const responsibilities: { title: string; roles: Committee[] }[] = [
     ],
   },
   {
-    title: "Administration and facilities",
+    title: "Administration and Facilities",
     roles: [
       { name: "AAC", members: people("Dr. K Sri Rama Murty") },
       { name: "ARC", members: people("Dr. Ganesh / Dr. Ankit") },

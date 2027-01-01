@@ -4,32 +4,18 @@ interface SectionProps {
   id: string;
   title: string;
   intro?: ReactNode;
-  tinted?: boolean;
   children: ReactNode;
 }
 
-const Section = ({
-  id,
-  title,
-  intro,
-  tinted = false,
-  children,
-}: SectionProps) => (
+const Section = ({ id, title, intro, children }: SectionProps) => (
   <section
     id={id}
     aria-labelledby={`${id}-title`}
-    className={`py-14 sm:py-16 ${tinted ? "bg-tint" : ""}`}
+    className="border-t border-line py-10 first:border-t-0 first:pt-0"
   >
-    <div className="container-page">
-      <h2
-        id={`${id}-title`}
-        className="font-serif text-3xl font-bold leading-tight text-primary"
-      >
-        {title}
-      </h2>
-      {intro && <div className="mt-3 max-w-prose text-muted">{intro}</div>}
-      <div className="mt-8">{children}</div>
-    </div>
+    <h2 id={`${id}-title`}>{title}</h2>
+    {intro && <div className="mt-4 text-muted">{intro}</div>}
+    <div className="mt-6">{children}</div>
   </section>
 );
 

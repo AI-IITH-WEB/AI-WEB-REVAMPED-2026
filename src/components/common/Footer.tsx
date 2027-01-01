@@ -1,11 +1,6 @@
 import { Link } from "react-router-dom";
-import {
-  contact,
-  DEPARTMENT,
-  existingSiteLinks,
-  navigation,
-  socialLinks,
-} from "@/data/site";
+import { departmentPages } from "@/data/departmentPages";
+import { contact, DEPARTMENT, navigation, socialLinks } from "@/data/site";
 import SmartLink from "./SmartLink";
 
 const linkClass =
@@ -15,9 +10,7 @@ const Footer = () => (
   <footer className="on-dark bg-primary-dark text-on-primary">
     <div className="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_2fr_1fr]">
       <div>
-        <h2 className="font-serif text-xl font-bold text-surface">
-          {DEPARTMENT}
-        </h2>
+        <p className="font-semibold text-surface">{DEPARTMENT}</p>
         <address className="mt-4 not-italic">
           {contact.addressLines.map((line) => (
             <span key={line} className="block">
@@ -39,7 +32,7 @@ const Footer = () => (
       </div>
 
       <nav aria-label="Footer">
-        <h2 className="font-semibold text-surface">Department</h2>
+        <p className="font-semibold text-surface">Department</p>
         <ul className="mt-3">
           {navigation.map((item) => (
             <li key={item.path}>
@@ -51,21 +44,26 @@ const Footer = () => (
         </ul>
       </nav>
 
-      <nav aria-label="Existing website">
-        <h2 className="font-semibold text-surface">On the existing website</h2>
+      <nav aria-label="More from the department">
+        <p className="font-semibold text-surface">More from the Department</p>
         <ul className="mt-3 grid grid-cols-2 gap-x-6">
-          {existingSiteLinks.map((link) => (
-            <li key={link.href}>
-              <SmartLink href={link.href} className={linkClass}>
-                {link.label}
-              </SmartLink>
+          <li>
+            <Link to="/news/archive" className={linkClass}>
+              News
+            </Link>
+          </li>
+          {departmentPages.map((page) => (
+            <li key={page.path}>
+              <Link to={page.path} className={linkClass}>
+                {page.content.title}
+              </Link>
             </li>
           ))}
         </ul>
       </nav>
 
       <nav aria-label="Social media">
-        <h2 className="font-semibold text-surface">Follow us</h2>
+        <p className="font-semibold text-surface">Follow Us</p>
         <ul className="mt-3">
           {socialLinks.map((link) => (
             <li key={link.href}>

@@ -1,0 +1,195 @@
+{
+  "title": "Internship",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Indian Institute of Technology Hyderabad (IITH) welcomes you to the Dream Destination of Future Industry, Academic & Innovation leaders where each one enthusiastically endeavours our efforts towards our motto – Inventing & Innovating in Technology for Humanity (IITH)."
+    },
+    {
+      "type": "text",
+      "text": "IITH, established in 2008, as one of the second Generation IITs, has reached a respectable position in both academics, research, technology development and startups in the short span of 15 years. In the recent Indian National Ranking (NIRF-2023), IITH is placed at 3rd in Innovation and 8th among Engineering institutes in India. This would not have been possible without the brilliant students and the Passionate faculty that form the IITH family."
+    },
+    {
+      "type": "text",
+      "text": "IITH has 310+ full-time faculty, 4,700+ students (PG+PhD students accounting for about 60%). The institute has a strong research focus with INR 1200+ Cr (140+ million USD) of R&D funding, 10,500+ publications, 275+ Patents, and 190+ startups (that generated 1100+ jobs and a revenue of INR 1500+ Cr (180+ million USD)."
+    },
+    {
+      "type": "h2",
+      "text": "Our Collaborations"
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "src": "/images/department/partner-ibm.webp",
+          "alt": "IBM",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-nvidia.webp",
+          "alt": "NVIDIA",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-hyundai.webp",
+          "alt": "Hyundai",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-xilinx.webp",
+          "alt": "Xilinx",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-suzuki.webp",
+          "alt": "Suzuki",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-microsoft.webp",
+          "alt": "Microsoft",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-accenture.webp",
+          "alt": "Accenture",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-university-of-tokyo.webp",
+          "alt": "The University of Tokyo",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-nasscom.webp",
+          "alt": "nasscom",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-adobe.webp",
+          "alt": "Adobe",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-honeywell.webp",
+          "alt": "Honeywell",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-lvpei.webp",
+          "alt": "L V Prasad Eye Institute",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/images/department/partner-drdo.webp",
+          "alt": "DRDO",
+          "width": 150,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Past Recruiters"
+    },
+    {
+      "type": "image",
+      "src": "/images/department/past-recruiters.webp",
+      "alt": "Logos of past recruiters: Microsoft, Google, NVIDIA, Amazon, Samsung, Bosch, NPCI, ZS, Intel Labs, Flipkart, Oracle, Philips, JPMorgan Chase, Razorpay, Accenture, Qualcomm, Goldman Sachs, MathWorks, Morgan Stanley, Airtel, Rakuten, Publicis Sapient, Kore.ai, Texas Instruments, Dell, Salesforce, Oppo, Suzuki, ServiceNow, Mercedes-Benz, Sahaj, Xilinx, Yokogawa, D E Shaw, Sprinklr, eClerx, Fujitsu, NTT, TCS, Media.net, Perceptive Analytics, Blend360, Fourth Frontier, Games24x7, Aira Matrix, KLA Tencor, Legato, Netradyne, Verint, Mitsubishi Electric, American Express, Honeywell, Providence, Dolat Capital, TSMC, PayPal and Toshiba",
+      "width": 1198,
+      "height": 535
+    },
+    {
+      "type": "h2",
+      "text": "Why Hire Software Developers from the AI Department?"
+    },
+    {
+      "type": "h3",
+      "text": "Strong Mathematical Foundation"
+    },
+    {
+      "type": "text",
+      "text": "Courses in Matrix Theory, Random Variables, Stochastic Processes, Convex Optimization, and Bayesian Data Analysis provide a rigorous mathematical foundation essential for machine learning."
+    },
+    {
+      "type": "h3",
+      "text": "Specialized Focus"
+    },
+    {
+      "type": "text",
+      "text": "The AI department specifically emphasizes AI and ML principles, algorithms, and applications, giving students an edge over their peers in computer science (CSE) and electrical engineering (EE) departments."
+    },
+    {
+      "type": "h3",
+      "text": "Data Handling Expertise"
+    },
+    {
+      "type": "text",
+      "text": "AI engineers are adept at managing and analyzing large-scale data, enabling companies to derive insightful information about clients and customers from vast datasets."
+    },
+    {
+      "type": "image",
+      "src": "/images/department/ai-disciplines.webp",
+      "alt": "Diagram: Artificial Intelligence draws on Computer Science, Electrical and Mathematics",
+      "width": 802,
+      "height": 617
+    },
+    {
+      "type": "h3",
+      "text": "Future-Proof Talent"
+    },
+    {
+      "type": "text",
+      "text": "Access to highly skilled professionals adept in AI and machine learning, ensuring your team is equipped for evolving industry demands."
+    },
+    {
+      "type": "h3",
+      "text": "Integrated Skillset"
+    },
+    {
+      "type": "text",
+      "text": "AI engineers combine expertise in software development and data engineering, enabling seamless data-driven application development."
+    },
+    {
+      "type": "h3",
+      "text": "Dual Competency"
+    },
+    {
+      "type": "text",
+      "text": "Proficient in building AI-driven applications and managing the necessary data, making them invaluable assets to any team."
+    },
+    {
+      "type": "h2",
+      "text": "Industry Experience of M-Tech Students"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Less than 1 year - 55%",
+        "1 to 2 years of experience - 35%",
+        "2+ years of experience - 10%"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "GATE Qualified in CS: 58.1%",
+        "GATE Qualified in EE: 19.4%",
+        "MSc Maths & Computing: 9.7%",
+        "Other Qualifications: 12.9%"
+      ]
+    }
+  ]
+}

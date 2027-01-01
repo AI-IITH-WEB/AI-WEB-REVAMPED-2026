@@ -71,7 +71,7 @@ const VisvesvarayaScheme = () => (
       </p>
     </Topic>
 
-    <Topic title="Selection process">
+    <Topic title="Selection Process">
       <p>
         Shortlisted candidates are informed by email and interviewed online,
         possibly over multiple rounds. Applications are screened once every two

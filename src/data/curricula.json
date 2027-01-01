@@ -2,7 +2,7 @@
   {
     "id": "btech-2026",
     "programme": "B.Tech",
-    "label": "2026 batch",
+    "label": "2026 Batch",
     "title": "B.Tech in Artificial Intelligence (2026)",
     "semesters": [
       {
@@ -387,7 +387,7 @@
   {
     "id": "btech-2025",
     "programme": "B.Tech",
-    "label": "2025 batch",
+    "label": "2025 Batch",
     "title": "B.Tech in Artificial Intelligence (2025)",
     "semesters": [
       {
@@ -786,7 +786,7 @@
   {
     "id": "btech-2024",
     "programme": "B.Tech",
-    "label": "2024 batch",
+    "label": "2024 Batch",
     "title": "B.Tech in Artificial Intelligence (2024)",
     "semesters": [
       {
@@ -1128,8 +1128,8 @@
   {
     "id": "btech-2023",
     "programme": "B.Tech",
-    "label": "2022 and 2023 batches",
-    "title": "B.Tech in Artificial Intelligence (2022 and 2023 batches)",
+    "label": "2022 and 2023 Batches",
+    "title": "B.Tech in Artificial Intelligence (2022 and 2023 Batches)",
     "semesters": [
       {
         "year": 1,
@@ -1472,13 +1472,13 @@
   {
     "id": "btech-electives",
     "programme": "B.Tech",
-    "label": "Elective baskets",
-    "title": "B.Tech elective baskets",
+    "label": "Elective Baskets",
+    "title": "B.Tech Elective Baskets",
     "semesters": [],
     "notes": [],
     "lists": [
       {
-        "title": "Basket: Core AI and ML (At least 6 credits from the following)",
+        "title": "Basket: Core AI and ML (At Least 6 Credits from the Following)",
         "courses": [
           {
             "code": "AI3102",
@@ -1531,7 +1531,7 @@
         ]
       },
       {
-        "title": "Basket: Data Analytics (At least 3 credits from following)",
+        "title": "Basket: Data Analytics (At Least 3 Credits from Following)",
         "courses": [
           {
             "code": "CS6890",
@@ -1572,7 +1572,7 @@
         ]
       },
       {
-        "title": "Basket: Speech, Vision and Language Technologies (At least 3 credits from the following)",
+        "title": "Basket: Speech, Vision and Language Technologies (At Least 3 Credits from the Following)",
         "courses": [
           {
             "code": "CS6370",
@@ -1613,7 +1613,7 @@
         ]
       },
       {
-        "title": "Basket: Other Applications of AI (At least 3 credits from the following)",
+        "title": "Basket: Other Applications of AI (At Least 3 Credits from the Following)",
         "courses": [
           {
             "code": "AI5153",
@@ -1828,8 +1828,8 @@
   {
     "id": "mtech-2yr",
     "programme": "M.Tech",
-    "label": "2 years (TA)",
-    "title": "M.Tech (2 years)",
+    "label": "2 Years (TA)",
+    "title": "M.Tech (2 Years)",
     "semesters": [
       {
         "year": 1,
@@ -1935,8 +1935,8 @@
   {
     "id": "mtech-ra-july",
     "programme": "M.Tech",
-    "label": "3 years (RA), July",
-    "title": "M.Tech RA, July admission (3 years)",
+    "label": "3 Years (RA), July",
+    "title": "M.Tech RA, July Admission (3 Years)",
     "semesters": [
       {
         "year": 1,
@@ -2074,8 +2074,8 @@
   {
     "id": "mtech-ra-january",
     "programme": "M.Tech",
-    "label": "3 years (RA), January",
-    "title": "M.Tech RA, January admission (3 years)",
+    "label": "3 Years (RA), January",
+    "title": "M.Tech RA, January Admission (3 Years)",
     "semesters": [
       {
         "year": 1,
@@ -2214,12 +2214,12 @@
     "id": "mtech-electives",
     "programme": "M.Tech",
     "label": "Electives",
-    "title": "M.Tech electives",
+    "title": "M.Tech Electives",
     "semesters": [],
     "notes": [],
     "lists": [
       {
-        "title": "Elective list",
+        "title": "Elective List",
         "courses": [
           {
             "name": "Intro to Statistical Learning Theory",
@@ -2429,12 +2429,12 @@
     "id": "phd-electives",
     "programme": "PhD",
     "label": "Electives",
-    "title": "PhD electives",
+    "title": "PhD Electives",
     "semesters": [],
     "notes": [],
     "lists": [
       {
-        "title": "Elective list",
+        "title": "Elective List",
         "courses": [
           {
             "name": "Intro to Statistical Learning Theory",

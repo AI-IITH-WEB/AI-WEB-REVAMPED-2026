@@ -24,7 +24,7 @@ const Portrait = ({ src, name, className = "" }: PortraitProps) => {
           <div
             role="img"
             aria-label={`Photo of ${name} is unavailable`}
-            className="flex h-full items-center justify-center font-serif text-4xl text-primary"
+            className="flex h-full items-center justify-center text-4xl text-primary"
           >
             {initials}
           </div>

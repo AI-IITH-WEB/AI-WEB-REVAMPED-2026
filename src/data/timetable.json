@@ -2,7 +2,7 @@
   {
     "id": "btech-1",
     "label": "B.Tech Year 1",
-    "title": "B.Tech, first year",
+    "title": "B.Tech, First Year",
     "courses": [
       {
         "code": "MA1110",
@@ -89,7 +89,7 @@
   {
     "id": "btech-2",
     "label": "B.Tech Year 2",
-    "title": "B.Tech, second year",
+    "title": "B.Tech, Second Year",
     "courses": [
       {
         "code": "MA2150",
@@ -153,7 +153,7 @@
   {
     "id": "btech-3",
     "label": "B.Tech Year 3",
-    "title": "B.Tech, third year and mini projects",
+    "title": "B.Tech, Third Year and Mini Projects",
     "courses": [
       {
         "code": "AI3000",
@@ -188,7 +188,7 @@
   {
     "id": "mtech",
     "label": "M.Tech",
-    "title": "M.Tech courses and thesis",
+    "title": "M.Tech Courses and Thesis",
     "courses": [
       {
         "code": "AI5030",

@@ -1,0 +1,42 @@
+{
+  "title": "Talk: Challenges in Long-Horizon Open-Ended Learning",
+  "blocks": [
+    {
+      "type": "facts",
+      "items": [
+        {
+          "label": "Title of the Talk",
+          "value": "Challenges in long horizon open ended learning"
+        },
+        {
+          "label": "Speaker",
+          "value": "Dr. Vihang Patil."
+        },
+        {
+          "label": "Venue",
+          "value": "A-LH2"
+        },
+        {
+          "label": "Date & Time",
+          "value": "Wednesday, 21 May 2025, 11:00 am to 12:00pm."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Abstract"
+    },
+    {
+      "type": "text",
+      "text": "Long-horizon, open-ended learning remains one of the core challenges in scaling intelligent systems. As agents operate over extended timescales and across diverse environments, they must reason over delayed consequences, assign credit effectively, and model complex, multimodal trajectories. In this talk, we focus on two central challenges: (1) credit assignment in reinforcement learning under delayed reward and long-horizon conditions, and (2) using sub-quadratic complexity models for efficient generative modelling. (Spoiler: We don’t need transformers!)"
+    },
+    {
+      "type": "h2",
+      "text": "Speaker’s Bio"
+    },
+    {
+      "type": "text",
+      "text": "Vihang Patil is an applied scientist in the post-training team of Rufus, Amazon’s shopping chatbot. His current research focuses on aligning generative models using reinforcement learning. Previously, he completed his doctoral studies in Prof. Sepp Hochreiter’s group in JKU, Austria. His doctoral research centered on long-term credit assignment in reinforcement learning and abstraction-building algorithms to enhance learning efficiency."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "title": "Events",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Workshop on Foundations of Ethical AI"
+    },
+    {
+      "type": "facts",
+      "items": [
+        {
+          "label": "Date",
+          "value": "16th–19th June 2026"
+        },
+        {
+          "label": "Venue",
+          "value": "IIIT Hyderabad, Gachibowli"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "[Read more about this event](/events/foundations-of-ethical-ai-2026)"
+    },
+    {
+      "type": "h2",
+      "text": "Talk: Challenges in Long-Horizon Open-Ended Learning"
+    },
+    {
+      "type": "facts",
+      "items": [
+        {
+          "label": "Speaker",
+          "value": "Dr. Vihang Patil"
+        },
+        {
+          "label": "Venue",
+          "value": "A-LH2"
+        },
+        {
+          "label": "Date & Time",
+          "value": "Wednesday, 21 May 2025, 11:00 am to 12:00pm"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "[Read more about this event](/events/long-horizon-open-ended-learning)"
+    },
+    {
+      "type": "h2",
+      "text": "Ideathon AI Day 2K25"
+    },
+    {
+      "type": "facts",
+      "items": [
+        {
+          "label": "Organized by",
+          "value": "The Department of AI, IIT Hyderabad"
+        },
+        {
+          "label": "Theme",
+          "value": "AI & X"
+        },
+        {
+          "label": "Registration Deadline",
+          "value": "26th January 2025, 12:00 AM IST"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "[Read more about this event](/events/ideathon-ai-day-2025)"
+    },
+    {
+      "type": "h2",
+      "text": "Balancing Skepticism and Innovation: The Intersection of Entrepreneurship and AI"
+    },
+    {
+      "type": "facts",
+      "items": [
+        {
+          "label": "Speaker",
+          "value": "Omkar Patil"
+        },
+        {
+          "label": "Host Faculty",
+          "value": "Dr. Shantanu Desai"
+        },
+        {
+          "label": "Date & Time",
+          "value": "Tuesday, March 2 · 13:00 – 14:30"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "[Read more about this event](/events/entrepreneurship-and-ai)"
+    },
+    {
+      "type": "h2",
+      "text": "Overview of AI Adoption in Industry – Case Studies & Approach"
+    },
+    {
+      "type": "facts",
+      "items": [
+        {
+          "label": "Speaker",
+          "value": "Surendra Tipparaju"
+        },
+        {
+          "label": "Host Faculty",
+          "value": "Dr. Maunendra Sankar Desarkar"
+        },
+        {
+          "label": "Date & Time",
+          "value": "Saturday, February 17, 2024 · 11:00 – 13:00 IST"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "[Read more about this event](/events/ai-adoption-in-industry)"
+    },
+    {
+      "type": "h2",
+      "text": "Building Useful Robots – from Industry to House-hold"
+    },
+    {
+      "type": "facts",
+      "items": [
+        {
+          "label": "Speaker",
+          "value": "Dr. Chayan Sarkar"
+        },
+        {
+          "label": "Host Faculty",
+          "value": "Dr. Rekha Raja"
+        },
+        {
+          "label": "Date & Time",
+          "value": "Thursday, February 1 · 12:30 – 13:30"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "[Read more about this event](/events/building-useful-robots)"
+    }
+  ]
+}

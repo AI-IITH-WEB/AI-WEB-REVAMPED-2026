@@ -1,0 +1,201 @@
+{
+  "title": "Projects",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Faculty in the AI department at IIT-Hyderabad are involved in many projects with the Government as well as industry. Here is an indicative list of some projects currently being handled (or handled in recent past) by the department faculty members."
+    },
+    {
+      "type": "h2",
+      "text": "Ongoing Projects"
+    },
+    {
+      "type": "image",
+      "src": "/images/department/projects-vision.webp",
+      "alt": "Street scene with cars, people and signs outlined by an object detection model",
+      "width": 617,
+      "height": 347
+    },
+    {
+      "type": "list",
+      "items": [
+        "Weakly supervised object detection from aerial imagery"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "for digital addressing"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Explainability of Vision Transformers",
+        "Facial scanning"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/department/projects-bandits.webp",
+      "alt": "Cartoon octopus playing many slot machines at once",
+      "width": 617,
+      "height": 347
+    },
+    {
+      "type": "list",
+      "items": [
+        "Multi-Arm Bandits, Strategic Classification, Bayesian Persuasion",
+        "Fairness in Multi-Agent Multi-Arm Bandits, Best Arm Identification",
+        "Development of Real-Time Audio and Speech Modules for Robot Audition",
+        "NLP for doctor-patient conversations",
+        "Machine Translation and LLMs",
+        "Domain Adaptation"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/department/projects-network.webp",
+      "alt": "Glowing figures of people linked in a network",
+      "width": 622,
+      "height": 387
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bayesian Causal Discovery",
+        "Strategic Classification",
+        "Modeling Latent Space as GMM for Generative Models",
+        "Machine Unlearning in LLMs (Knowledge Unlearning)",
+        "Continual Learning for NLP, LLMs for Misinformation",
+        "Generation and Detection, RAG",
+        "Continual Learning based on Neuro-Inspired Architectures",
+        "How incentives influence customer load reduction in smart grid using multi-arm bandits.",
+        "Framework and Algorithms for RAN Intelligence Controllers",
+        "Multi-model object detection model for autonomous navigation",
+        "Adversarial Attacks and robustness in Autonomous Vehicles.",
+        "Simulation for Autonomous Vehicles",
+        "GPS Denied Indoor UAV Navigation using Reinforcement Learning",
+        "AI Algorithms for Arm Manipulator Robot (TAMP)",
+        "Autonomous vehicles"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/department/projects-autonomous-vehicles.webp",
+      "alt": "Illustration of connected cars sensing traffic and pedestrians at a crossing",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "type": "h2",
+      "text": "Projects in the Past"
+    },
+    {
+      "type": "h3",
+      "text": "Deep Learning for Long-Tailed Computer Vision Tasks"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dr Konda Redddy M",
+        "Funding Agency: SERB",
+        "2023-2025"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Development of Real-Time Video Perception Capabilities for an Autonomous Robot"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dr. Sumohana Channappayya, Dr. Vineeth N. Balasubramanian",
+        "Funding Agency: DRDO",
+        "2022-2026"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Development of Real-Time Audio and Speech Processing Modules for Robot Audition"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dr. Sri Rama Murthy K, Dr. Aditya Siripuram",
+        "Funding Agency: DRDO",
+        "2022-2026"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Learning in the Presence of Strategic Agents"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dr. Ganesh Ghalme, Dr. Vineeth Balasubramanian, Dr. Shweta Jain (IIT Ropar)",
+        "Funding Agency: SERB-CRG",
+        "2022-2025"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Earthquake Early Warning System (EEWS) Using Deep Learning Approaches"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Prof. C Krishna Mohan",
+        "Funding Agency: Ministry of Earth Sciences",
+        "2022-2025"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Development of Digital Scene Matching Area Correlation (DSMAC) Algorithms and Prototype System"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dr. Sumohana Channappayya, Dr. Amit Acharyya",
+        "Funding Agency: Ministry of Earth Sciences",
+        "2021-2023"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Generating Autosuggests for Search Queries"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dr. Maunendra Sankar Desarkar",
+        "Funding Agency: Microsoft",
+        "2021-2023"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Getting Better Business Insights with Alternative Data Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dr. Srijith PK, Dr. Maunendra Sankar Desarkar",
+        "Funding Agency: Accenture Advanced Technology Labs",
+        "2020-2022"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Advanced Vision Technologies for Road Mobility and Safety"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dr. Vineeth Balasubramiam, Dr. Srijith PK",
+        "Funding Agency: SERB",
+        "2019-2023"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,4 @@
 import type { AdmissionNotice } from "@/types/content";
-import { SITE_ORIGIN } from "./site";
 
 /**
  * Admission notices. Add, edit or remove entries here: the Admissions page
@@ -14,7 +13,7 @@ export const admissionNotices: AdmissionNotice[] = [
     links: [
       {
         label: "Round 1 interview shortlist (PDF)",
-        href: `${SITE_ORIGIN}/wp-content/uploads/2026/11/Interview-Shortlisted-Candidates.pdf`,
+        href: "/documents/Interview-Shortlisted-Candidates.pdf",
       },
     ],
   },
@@ -102,7 +101,7 @@ export const admissionLinks = {
   cfiTechnical: "https://www.education.gov.in/en/technical-education-1",
   cfiCentral: "https://www.education.gov.in/central-universities",
   emds: "https://cse.iith.ac.in/admissions/mtechInDataScience.html",
-  visvesvarayaBrochure: `${SITE_ORIGIN}/wp-content/uploads/2025/05/Admission_Visvesvaraya_PhD_AI_2025.pdf`,
+  visvesvarayaBrochure: "/documents/Admission_Visvesvaraya_PhD_AI_2025.pdf",
 };
 
 export const mtechResearchAreas = [

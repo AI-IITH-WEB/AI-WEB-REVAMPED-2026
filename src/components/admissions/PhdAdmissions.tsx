@@ -4,7 +4,7 @@ import Topic from "./Topic";
 
 const PhdAdmissions = () => (
   <>
-    <Topic title="Direct PhD eligibility">
+    <Topic title="Direct PhD Eligibility">
       <p>
         For candidates who hold a BE/BTech/4-Year BS/MCA/MSc in one of the
         CS/EE/EC/AI/DS branches and have no Master&rsquo;s degree:
@@ -26,7 +26,7 @@ const PhdAdmissions = () => (
       </ul>
     </Topic>
 
-    <Topic title="Regular PhD eligibility">
+    <Topic title="Regular PhD Eligibility">
       <p>
         Candidates who do not qualify for the Special Ph.D. program are invited
         to apply under the Regular Ph.D. program, with one of the following:
@@ -48,7 +48,7 @@ const PhdAdmissions = () => (
       </ul>
     </Topic>
 
-    <Topic title="External PhD eligibility">
+    <Topic title="External PhD Eligibility">
       <p>
         For candidates who are employed full time, with one of the following:
       </p>
@@ -70,7 +70,7 @@ const PhdAdmissions = () => (
       </p>
     </Topic>
 
-    <Topic title="Selection process">
+    <Topic title="Selection Process">
       <p>
         The department shortlists applications based on academic background, and
         may use additional criteria on top of the eligibility criteria.
@@ -80,7 +80,7 @@ const PhdAdmissions = () => (
       </p>
     </Topic>
 
-    <Topic title="How to apply">
+    <Topic title="How to Apply">
       <p>
         Applications for all PhD programs are submitted through the centralized{" "}
         <SmartLink href={admissionLinks.phdPortal}>
@@ -96,7 +96,7 @@ const PhdAdmissions = () => (
       </p>
     </Topic>
 
-    <Topic title="General notes">
+    <Topic title="General Notes">
       <ul className="prose-list">
         <li>
           Candidates from other branches who have completed relevant coursework

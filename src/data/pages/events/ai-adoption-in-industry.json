@@ -1,0 +1,42 @@
+{
+  "title": "Overview of AI Adoption in Industry – Case Studies & Approach",
+  "blocks": [
+    {
+      "type": "facts",
+      "items": [
+        {
+          "label": "Title of the Talk",
+          "value": "Overview of AI Adoption in Industry – Case Studies and Approach"
+        },
+        {
+          "label": "Speaker",
+          "value": "Surendra Tipparaju"
+        },
+        {
+          "label": "Host Faculty",
+          "value": "Dr. Maunendra Sankar Desarkar"
+        },
+        {
+          "label": "Date & Time",
+          "value": "Saturday, February 17, 2024 · 11:00 – 13:00 IST"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Abstract"
+    },
+    {
+      "type": "text",
+      "text": "Artificial intelligence (AI) is transforming various sectors of the economy, from manufacturing to healthcare, by enhancing productivity, efficiency, and innovation. However, adopting AI in industry is not a straightforward process, as it involves various challenges and opportunities. In this session, we will present an overview of the current state of AI adoption in industry. Will also share some best practices and lessons. Finally, we will discuss a approach for AI adoption in industry, covering the key steps and factors to consider. The session is intended for anyone who is interested in learning more about how AI is being used in industry, and what are the main challenges and opportunities. The session will provide insights and recommendations for both AI practitioners and decision-makers, as well as researchers and educators who want to understand the real-world applications and implications of AI. The session will also include a Q&A session, where the attendees can interact with the speakers and ask questions."
+    },
+    {
+      "type": "h2",
+      "text": "Speaker Profile"
+    },
+    {
+      "type": "text",
+      "text": "[Surendra Tipparaju](https://www.linkedin.com/in/surendratipparaju) is working as a Principle Architect Manager in Microsoft and He is a Sr. Director in Microsoft from past 16 years. He completed his Masters Degree from Indian Institute of Management, Calcutta."
+    }
+  ]
+}

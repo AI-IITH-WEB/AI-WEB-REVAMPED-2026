@@ -2,7 +2,8 @@ import { committees, responsibilities } from "@/data/committees";
 import { courseAnchor, courseContents } from "@/data/courseContents";
 import { faculty, staff } from "@/data/people";
 import { curricula } from "@/data/programs";
-import { existingSiteLinks, navigation } from "@/data/site";
+import { contentPages } from "@/data/departmentPages";
+import { navigation } from "@/data/site";
 
 export interface SearchEntry {
   title: string;
@@ -12,6 +13,11 @@ export interface SearchEntry {
 
 const pages: SearchEntry[] = navigation.flatMap((item) => [
   { title: item.title, detail: "Page", href: item.path },
+  ...(item.children ?? []).map((child) => ({
+    title: child.title,
+    detail: item.title,
+    href: child.path,
+  })),
   ...item.sections.map((section) => ({
     title: section.title,
     detail: item.title,
@@ -35,7 +41,7 @@ const people: SearchEntry[] = [
 const contents: SearchEntry[] = courseContents.flatMap((group) =>
   group.courses.map((course) => ({
     title: `${course.code} ${course.name}`,
-    detail: "Course contents",
+    detail: "Course Contents",
     href: `/programs#${courseAnchor(course)}`,
   })),
 );
@@ -70,17 +76,26 @@ const roles: SearchEntry[] = [
   href: "/contact#committees",
 }));
 
-const existingSite: SearchEntry[] = existingSiteLinks.map((link) => ({
-  title: link.label,
-  detail: "On the existing website",
-  href: link.href,
-}));
+/** Pages from the content files, with their main headings. */
+const contentEntries: SearchEntry[] = [
+  { title: "News Archive", detail: "Page", href: "/news/archive" },
+  ...contentPages.map((page) => ({
+    title: page.content.title,
+    detail: [
+      page.parent?.title ?? "Page",
+      ...page.content.blocks.flatMap((block) =>
+        block.type === "h2" ? [block.text] : [],
+      ),
+    ].join(", "),
+    href: page.path,
+  })),
+];
 
 const index = [
   ...pages,
   ...people,
   ...roles,
-  ...existingSite,
+  ...contentEntries,
   ...contents,
   ...courses,
 ];

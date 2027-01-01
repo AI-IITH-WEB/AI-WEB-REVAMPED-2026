@@ -1,0 +1,176 @@
+{
+  "title": "Research Labs",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Research Labs"
+    },
+    {
+      "type": "h3",
+      "text": "Bayesian Reasoning And INtelligence (BRAIN)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The BRAIN research group, led by Prof. Srijith P K, specializes in probabilistic ML, DL, Bayesian learning, Continual Learning, Domain Generalization, Causality, and NLP.",
+        "Funding Agencies: Sony, JICA, Intel, Accenture, SERB",
+        "Recent Achievement: Prof. Srijith received the Young Researchers Scientist Award from Sony Research 2023"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Game Theory Lab (GT)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The GT research group led by Dr. Ganesh Sambhaji Ghalme, focuses on Fairness in ML, Fair Division, Multi-Armed Bandits, Persuasion, Strategic Classification, and Machine Learning.",
+        "Recent Achievement: Dr. Ganesh received a grant of 750,000 USD from the Bill & Melinda Gates Foundation."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Data-Driven Intelligence & Learning Lab (DiL)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The DiL research group led by Dr. Konda Reddy Mopuri, broadly focuses on Data Science & Engineering, ML, DL, Computer Vision, and Image/Signal Processing.",
+        "Funding: TiHAN, Science and Engineering Research Board (SERB)"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Lab for Video and Image Analysis (LFOVIA)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The LFOVIA research group at IIT Hyderabad, led by Prof. Sumohana, focuses on image and video quality assessment, multimedia communication, and biomedical imaging.",
+        "Funding Agencies: DRDO, Grand Challenges Canada, Honeywell, Intel, Invecas, LVPEI, MathWorks, MHRD, Qualcomm, and TCS."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Visual Learning and Intelligence Lab (VIGIL)"
+    },
+    {
+      "type": "text",
+      "text": "VIGIL lab research group led by Prof. C. Krishna Mohan works in the research areas of video content analysis, computer vision, machine learning, and deep learning."
+    },
+    {
+      "type": "h3",
+      "text": "Robotics"
+    },
+    {
+      "type": "text",
+      "text": "Robotics research group led by Dr. Rekha Raja works in the research areas of Robotics Agricultural Robotics, Robot Learning, Motion Planning, Computer Vision, and AI Algorithms."
+    },
+    {
+      "type": "h2",
+      "text": "TiHAN"
+    },
+    {
+      "type": "image",
+      "src": "/images/department/tihan-logo.webp",
+      "alt": "TiHAN, IIT Hyderabad",
+      "width": 296,
+      "height": 87
+    },
+    {
+      "type": "text",
+      "text": "The Department of Science and Technology (DST) under the National Mission on Interdisciplinary Cyber-Physical Systems (NM-ICPS), Govt. of India, has sanctioned the prestigious Technology Innovation Hub in Autonomous Navigation led by Prof. Rajalakshmi."
+    },
+    {
+      "type": "h3",
+      "text": "Vision"
+    },
+    {
+      "type": "text",
+      "text": "To become a global leader in next-generation smart mobility technologies utilizing reliable and efficient autonomous navigation and data acquisition systems."
+    },
+    {
+      "type": "h3",
+      "text": "Mission"
+    },
+    {
+      "type": "text",
+      "text": "To accelerate the adoption of autonomous navigation and next-generation smart mobility technologies for intelligent transportation and agricultural applications both in India and globally."
+    },
+    {
+      "type": "h3",
+      "text": "Research Areas"
+    },
+    {
+      "type": "text",
+      "text": "System sensors & control, real-time edge computing, AI/ML, security, simulators (virtual, physical, dummies), safety, testing & validation for UAVs and UGVs."
+    },
+    {
+      "type": "image",
+      "src": "/images/department/tihan-building.webp",
+      "alt": "The TiHAN building at IIT Hyderabad",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "type": "image",
+      "src": "/images/department/tihan-testbed.webp",
+      "alt": "Aerial view of the TiHAN testbed with its looped test tracks",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "type": "text",
+      "text": "[Visit Website](https://tihan.iith.ac.in/)"
+    },
+    {
+      "type": "h2",
+      "text": "AIS(w)ARYAM (Center of Excellence)"
+    },
+    {
+      "type": "h3",
+      "text": "Academia"
+    },
+    {
+      "type": "text",
+      "text": "Technology: IIT Bombay, IIT Delhi, IIT Dharwad, IIT Bhilai, IIT Mandi, IIIT Delhi, University of Hyderabad"
+    },
+    {
+      "type": "text",
+      "text": "Domain Policy: ISB, IIHS, CEPT - Ahmedabad, SPA"
+    },
+    {
+      "type": "h3",
+      "text": "Government"
+    },
+    {
+      "type": "text",
+      "text": "State Govt of Telangana, National Smart Cities Mission, RICH Telangana, National Remote Sensing Centre"
+    },
+    {
+      "type": "h3",
+      "text": "NGOs"
+    },
+    {
+      "type": "text",
+      "text": "Wadhwani AI, eGov Foundation ICLEI South Asia, India Smart Grid Forum, MARI-India, United Way"
+    },
+    {
+      "type": "h3",
+      "text": "Global"
+    },
+    {
+      "type": "text",
+      "text": "Texas A&M University, University of Michigan, Nihon University, Swinburne University, University of Agder, TU Delft"
+    },
+    {
+      "type": "h3",
+      "text": "Corporate"
+    },
+    {
+      "type": "text",
+      "text": "Greenko, Ubuntoo, Google, Suzuki R&D, Kreayotoo, Cyeint, Honewell, ReSustainability, ZF Mobility, SiliconLabs"
+    }
+  ],
+  "intro": "Leading the way in AI research and innovation"
+}

@@ -5,13 +5,11 @@ interface TopicProps {
   children: ReactNode;
 }
 
-/** Heading on the left, text on the right, for long admission sections. */
+/** A sub-section of the long admission sections. */
 const Topic = ({ title, children }: TopicProps) => (
-  <div className="grid gap-3 border-t border-line py-8 md:grid-cols-[14rem_1fr] md:gap-10">
-    <h3 className="font-serif text-xl font-bold leading-snug text-primary">
-      {title}
-    </h3>
-    <div className="max-w-prose space-y-4">{children}</div>
+  <div className="border-t border-line py-7 first:border-t-0 first:pt-0">
+    <h3>{title}</h3>
+    <div className="mt-3 space-y-4">{children}</div>
   </div>
 );
 

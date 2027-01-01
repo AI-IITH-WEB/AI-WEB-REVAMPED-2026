@@ -3,7 +3,11 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # The "Run workflow" button on the Actions page.
   workflow_dispatch:
+  # Daily at 9:00 AM IST; the time below is in UTC.
+  schedule:
+    - cron: "30 3 * * *"
 
 permissions:
   contents: read
@@ -25,6 +29,9 @@ jobs:
       # Uses the Yarn version named in package.json.
       - run: corepack enable
       - run: yarn install --immutable
+      # Stops here, leaving the live site as it is, if the sheet has a mistake.
+      - name: Read and check the Google Sheet
+        run: node scripts/fetch-sheets.mjs
       - run: yarn build
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

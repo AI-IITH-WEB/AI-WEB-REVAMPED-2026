@@ -1,0 +1,76 @@
+{
+  "title": "Ideathon AI Day 2K25",
+  "blocks": [
+    {
+      "type": "facts",
+      "items": [
+        {
+          "label": "Event Name",
+          "value": "Ideathon AI Day 2K25"
+        },
+        {
+          "label": "Organized by",
+          "value": "The Department of AI, IIT Hyderabad"
+        },
+        {
+          "label": "Theme",
+          "value": "AI & X"
+        },
+        {
+          "label": "Registration Deadline",
+          "value": "26th January 2025, 12:00 AM IST"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "We are excited to invite you to AI Day 2025, hosted by the Department of Artificial Intelligence, IIT Hyderabad. This year’s Ideathon is themed AI & X, offering you the chance to explore the endless possibilities of artificial intelligence and its intersection with diverse fields."
+    },
+    {
+      "type": "h2",
+      "text": "What Does “X” Mean?"
+    },
+    {
+      "type": "text",
+      "text": "“X” represents anything you can imagine integrating with AI, It could be:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "AI & Healthcare",
+        "AI & Sustainability",
+        "AI & Education",
+        "AI & Arts",
+        "AI & Robotics",
+        "AI & Business Innovations…or any other field you’re passionate about!"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "The sky’s the limit when blending AI with your ideas."
+    },
+    {
+      "type": "h2",
+      "text": "What’s in It for You?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "₹22,000 Cash Prize Pool",
+        "Certificates from the Department of AI*",
+        "Exclusive AI Day Merchandise"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "[Download Brochure](/documents/AI-Day-2025-brochure.pdf)"
+    },
+    {
+      "type": "image",
+      "src": "/images/department/ideathon-2025.webp",
+      "alt": "Ideathon AI Day 2025 poster",
+      "width": 467,
+      "height": 667
+    }
+  ]
+}

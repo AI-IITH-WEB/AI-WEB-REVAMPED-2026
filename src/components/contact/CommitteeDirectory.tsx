@@ -6,9 +6,7 @@ const CommitteeDirectory = () => (
     <div className="grid gap-x-12 gap-y-10 md:grid-cols-2">
       {committees.map((committee) => (
         <div key={committee.name}>
-          <h3 className="font-serif text-xl font-bold leading-snug text-primary">
-            {committee.name}
-          </h3>
+          <h3>{committee.name}</h3>
           {committee.convener && (
             <p className="mt-2">
               <span className="font-semibold">Convener:</span>{" "}
@@ -36,9 +34,7 @@ const CommitteeDirectory = () => (
     <div className="mt-14 grid gap-x-12 gap-y-10 lg:grid-cols-3">
       {responsibilities.map((group) => (
         <div key={group.title}>
-          <h3 className="border-b-2 border-primary pb-2 font-semibold text-primary">
-            {group.title}
-          </h3>
+          <h3 className="border-b-2 border-primary pb-2">{group.title}</h3>
           <dl className="divide-y divide-line">
             {group.roles.map((role) => (
               <div key={role.name} className="grid grid-cols-2 gap-4 py-2.5">

@@ -23,21 +23,15 @@ const Icon = ({
 );
 
 export const SearchIcon = () => (
-  <Icon>
+  <Icon size={18}>
     <circle cx="11" cy="11" r="7" />
     <path d="m20 20-4-4" />
   </Icon>
 );
 
-export const MenuIcon = () => (
-  <Icon>
-    <path d="M4 7h16M4 12h16M4 17h16" />
-  </Icon>
-);
-
-export const CloseIcon = () => (
-  <Icon>
-    <path d="m6 6 12 12M18 6 6 18" />
+export const ArrowUpIcon = () => (
+  <Icon size={18}>
+    <path d="M12 20V5M5 12l7-7 7 7" />
   </Icon>
 );
 

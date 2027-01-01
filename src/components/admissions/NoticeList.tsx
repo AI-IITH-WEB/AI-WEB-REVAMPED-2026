@@ -30,7 +30,7 @@ const NoticeList = ({ notices }: { notices: AdmissionNotice[] }) => {
               {notice.category}
             </span>
           </p>
-          <div className="max-w-prose">
+          <div>
             <p>{notice.text}</p>
             {notice.links?.map((link) => (
               <p key={link.href} className="mt-2">

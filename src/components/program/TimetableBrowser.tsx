@@ -33,12 +33,7 @@ const TimetableBrowser = () => {
       </div>
 
       <div className="mt-8 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3">
-        <h3
-          aria-live="polite"
-          className="font-serif text-2xl font-bold text-primary"
-        >
-          {selected.title}
-        </h3>
+        <h3 aria-live="polite">{selected.title}</h3>
         <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
           <li className="flex items-center gap-2">
             <span
@@ -61,7 +56,7 @@ const TimetableBrowser = () => {
         <TimetableWeek title={selected.title} courses={selected.courses} />
       </div>
 
-      <div className="mt-5 max-w-prose space-y-2 text-sm text-muted">
+      <div className="mt-5 space-y-2 text-sm text-muted">
         <p>
           A semester has six segments. Where two slots or rooms are separated by
           a slash, check with the department which one applies to you.
@@ -76,9 +71,7 @@ const TimetableBrowser = () => {
         )}
       </div>
 
-      <h4 className="mb-4 mt-10 font-serif text-xl font-bold text-primary">
-        Course details
-      </h4>
+      <h4 className="mb-4 mt-10">Course Details</h4>
       <TimetableCourses title={selected.title} courses={selected.courses} />
     </>
   );

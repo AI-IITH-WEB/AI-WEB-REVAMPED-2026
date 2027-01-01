@@ -50,9 +50,7 @@ const CourseContents = () => {
         .filter((group) => group.courses.length > 0)
         .map((group) => (
           <div key={group.id} className="mt-10">
-            <h3 className="border-b-2 border-primary pb-2 font-serif text-2xl font-bold text-primary">
-              {group.title}
-            </h3>
+            <h3 className="border-b-2 border-primary pb-2">{group.title}</h3>
             {group.courses.map((course) => (
               <CourseDetails
                 key={course.code}

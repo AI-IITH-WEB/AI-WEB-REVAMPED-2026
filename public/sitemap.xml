@@ -1,8 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ai.iith.ac.in/about</loc></url>
-  <url><loc>https://ai.iith.ac.in/programs</loc></url>
-  <url><loc>https://ai.iith.ac.in/people</loc></url>
-  <url><loc>https://ai.iith.ac.in/admissions</loc></url>
-  <url><loc>https://ai.iith.ac.in/contact</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/about</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/about/department</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/about/hod-message</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/about/programs-overview</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/about/logo</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/programs</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/people</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/people/prospective-faculty</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/admissions</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/contact</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/news/archive</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/events</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/events/foundations-of-ethical-ai-2026</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/events/long-horizon-open-ended-learning</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/events/ideathon-ai-day-2025</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/events/entrepreneurship-and-ai</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/events/ai-adoption-in-industry</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/events/building-useful-robots</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/awards</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/foundation-research</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/applied-research</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/research-labs</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/infrastructure</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/projects</loc></url>
+  <url><loc>https://ai-iith-web.github.io/AI-WEB-REVAMPED-2026/internship</loc></url>
 </urlset>

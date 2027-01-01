@@ -33,3 +33,6 @@ install-state.gz
 
 # build file
 tsconfig.app.tsbuildinfo
+
+# Pictures downloaded from the Google Sheet
+public/images/sheet

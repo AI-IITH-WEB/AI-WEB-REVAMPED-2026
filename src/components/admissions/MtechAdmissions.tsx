@@ -4,7 +4,7 @@ import Topic from "./Topic";
 
 const MtechAdmissions = () => (
   <>
-    <Topic title="M.Tech (3-year) program">
+    <Topic title="M.Tech (3-year) Program">
       <p>
         The 3-year program has the same number of credits as the 2-year program,
         but is more spread out so that students can focus more on research. It
@@ -76,7 +76,7 @@ const MtechAdmissions = () => (
       </dl>
     </Topic>
 
-    <Topic title="Selection process">
+    <Topic title="Selection Process">
       <p>
         For all modes, a preliminary shortlisting is based on academic
         background and/or GATE score. Candidates who satisfy the shortlisting
@@ -92,7 +92,7 @@ const MtechAdmissions = () => (
       </p>
     </Topic>
 
-    <Topic title="How to apply">
+    <Topic title="How to Apply">
       <p>
         Applications are accepted only through IIT Hyderabad&rsquo;s centralized{" "}
         <SmartLink href={admissionLinks.mtechPortal}>
@@ -108,7 +108,7 @@ const MtechAdmissions = () => (
       </p>
     </Topic>
 
-    <Topic title="Research areas">
+    <Topic title="Research Areas">
       <ul className="gap-8 sm:columns-2">
         {mtechResearchAreas.map((area) => (
           <li key={area} className="mb-1 break-inside-avoid">

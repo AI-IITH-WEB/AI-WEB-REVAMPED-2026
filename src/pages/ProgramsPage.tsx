@@ -1,4 +1,3 @@
-import PageHeader from "@/components/common/PageHeader";
 import Section from "@/components/common/Section";
 import SmartLink from "@/components/common/SmartLink";
 import CourseContents from "@/components/program/CourseContents";
@@ -6,6 +5,7 @@ import CurriculumBrowser from "@/components/program/CurriculumBrowser";
 import TimetableBrowser from "@/components/program/TimetableBrowser";
 import { courseAreas, programmes, programResources } from "@/data/programs";
 import { TIMETABLE_TERM } from "@/data/timetable";
+import PageTemplate from "@/components/layout/PageTemplate";
 import { usePageMeta } from "@/hooks/usePageMeta";
 
 const ProgramsPage = () => {
@@ -16,15 +16,16 @@ const ProgramsPage = () => {
   );
 
   return (
-    <>
-      <PageHeader title="Programs" path="/programs">
+    <PageTemplate
+      title="Programs"
+      intro={
         <p>
           The department offers a B.Tech, two M.Tech tracks and a PhD in
           Artificial Intelligence.
         </p>
-      </PageHeader>
-
-      <Section id="programs-offered" title="Programs offered">
+      }
+    >
+      <Section id="programs-offered" title="Programs Offered">
         <div className="divide-y divide-line border-y border-line">
           {programmes.map((programme) => (
             <article
@@ -33,9 +34,7 @@ const ProgramsPage = () => {
               className="grid gap-4 py-8 md:grid-cols-[2fr_3fr] md:gap-10"
             >
               <div>
-                <h3 className="font-serif text-2xl font-bold leading-snug text-primary">
-                  {programme.name}
-                </h3>
+                <h3>{programme.name}</h3>
                 <p className="mt-1 text-muted">{programme.duration}</p>
               </div>
               <div>
@@ -78,14 +77,13 @@ const ProgramsPage = () => {
         id="timetable"
         title={`Timetable, ${TIMETABLE_TERM}`}
         intro={<p>Weekly class times, rooms and course coordinators.</p>}
-        tinted
       >
         <TimetableBrowser />
       </Section>
 
       <Section
         id="course-contents"
-        title="Course contents"
+        title="Course Contents"
         intro={
           <p>Topics and suggested references. Select a course to open it.</p>
         }
@@ -93,11 +91,11 @@ const ProgramsPage = () => {
         <CourseContents />
       </Section>
 
-      <Section id="course-areas" title="Course areas" tinted>
+      <Section id="course-areas" title="Course Areas">
         <div className="gap-10 sm:columns-2 lg:columns-3">
           {courseAreas.map((area) => (
             <div key={area.title} className="mb-8 break-inside-avoid">
-              <h3 className="font-semibold text-primary">{area.title}</h3>
+              <h3>{area.title}</h3>
               <ul className="mt-2 space-y-1">
                 {area.courses.map((course) => (
                   <li key={course}>{course}</li>
@@ -117,7 +115,7 @@ const ProgramsPage = () => {
           ))}
         </ul>
       </Section>
-    </>
+    </PageTemplate>
   );
 };
 

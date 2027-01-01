@@ -147,7 +147,7 @@ const TimetableWeek = ({ title, courses }: TimetableWeekProps) => {
           ))}
         </div>
         <div aria-live="polite">
-          <h4 className="mt-5 font-semibold text-primary">{days[openDay]}</h4>
+          <h4 className="mt-5">{days[openDay]}</h4>
           {classes.length === 0 ? (
             <p className="mt-3 text-muted">No classes listed</p>
           ) : (

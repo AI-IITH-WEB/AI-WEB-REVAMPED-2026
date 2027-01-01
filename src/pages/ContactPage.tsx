@@ -1,9 +1,9 @@
-import PageHeader from "@/components/common/PageHeader";
 import Section from "@/components/common/Section";
 import CampusMap from "@/components/contact/CampusMap";
 import CommitteeDirectory from "@/components/contact/CommitteeDirectory";
 import { siteMaintainers } from "@/data/committees";
 import { contact } from "@/data/site";
+import PageTemplate from "@/components/layout/PageTemplate";
 import { usePageMeta } from "@/hooks/usePageMeta";
 
 const ContactPage = () => {
@@ -14,15 +14,16 @@ const ContactPage = () => {
   );
 
   return (
-    <>
-      <PageHeader title="Contact Info" path="/contact">
+    <PageTemplate
+      title="Contact Info"
+      intro={
         <p>
           Reach the department office, find us on campus, or look up who handles
           what.
         </p>
-      </PageHeader>
-
-      <Section id="contact-details" title="Contact details">
+      }
+    >
+      <Section id="contact-details" title="Contact Details">
         <dl className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <dt className="font-semibold text-primary">Phone</dt>
@@ -33,7 +34,7 @@ const ContactPage = () => {
             </dd>
           </div>
           <div>
-            <dt className="font-semibold text-primary">Department office</dt>
+            <dt className="font-semibold text-primary">Department Office</dt>
             <dd className="mt-2">
               <a href={`mailto:${contact.officeEmail}`} className="text-link">
                 {contact.officeEmail}
@@ -65,15 +66,15 @@ const ContactPage = () => {
         </dl>
       </Section>
 
-      <Section id="location" title="Location" tinted>
+      <Section id="location" title="Location">
         <CampusMap />
       </Section>
 
-      <Section id="committees" title="Committees and responsibilities">
+      <Section id="committees" title="Committees and Responsibilities">
         <CommitteeDirectory />
       </Section>
 
-      <Section id="site-maintainers" title="Site maintainers" tinted>
+      <Section id="site-maintainers" title="Site Maintainers">
         <ul className="grid gap-6 sm:grid-cols-3">
           {siteMaintainers.map((maintainer) => (
             <li key={maintainer.email}>
@@ -88,7 +89,7 @@ const ContactPage = () => {
           ))}
         </ul>
       </Section>
-    </>
+    </PageTemplate>
   );
 };
 

@@ -45,10 +45,10 @@ const CurriculumBrowser = () => {
       </div>
 
       <nav aria-label="Curricula" className="hidden lg:block">
-        <div className="sticky top-28 space-y-6">
+        <div className="sticky top-[calc(var(--header-height)+1.5rem)] space-y-6">
           {levels.map((level) => (
             <div key={level}>
-              <h3 className="font-semibold text-primary">{level}</h3>
+              <p className="font-semibold text-primary">{level}</p>
               <ul className="mt-2 border-l border-line">
                 {curricula
                   .filter((item) => item.programme === level)

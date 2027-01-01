@@ -1,0 +1,42 @@
+{
+  "title": "Workshop on Foundations of Ethical AI",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "We are delighted to announce that IIT Hyderabad and IIIT Hyderabad are jointly organizing a 4-day workshop on Foundations of Ethical AI (FEAI) 2026, scheduled from 16th–19th June 2026 at IIIT Hyderabad, Gachibowli."
+    },
+    {
+      "type": "text",
+      "text": "The FEAI 2026 workshop is designed as a vibrant platform for learning, collaboration, and thoughtful dialogue at the intersection of technology and society. As AI systems become increasingly pervasive, understanding their ethical implications is more critical than ever."
+    },
+    {
+      "type": "text",
+      "text": "Participants will engage with core topics including:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Fairness in AI/ML",
+        "Explainability and Interpretability",
+        "Privacy-Preserving AI",
+        "Policy and Governance",
+        "Ethical Decision-Making in AI systems"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "The workshop will feature expert talks, interactive sessions, and interdisciplinary discussions, bringing together researchers, practitioners, and students interested in building responsible and trustworthy AI systems."
+    },
+    {
+      "type": "text",
+      "text": "For details on speakers, schedule, and registration, please visit: [https://mll.iiit.ac.in/feai/](https://mll.iiit.ac.in/feai/)"
+    },
+    {
+      "type": "image",
+      "src": "/images/department/feai-2026.webp",
+      "alt": "Poster of the Foundations of Ethical AI Workshop 2026, 16 to 19 June 2026",
+      "width": 1024,
+      "height": 1024
+    }
+  ]
+}

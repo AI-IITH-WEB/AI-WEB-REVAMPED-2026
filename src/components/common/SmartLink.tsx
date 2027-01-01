@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { isExternal } from "@/utils/links";
+import { isExternal, isFile, publicUrl } from "@/utils/links";
 
 interface SmartLinkProps {
   href: string;
@@ -8,13 +8,20 @@ interface SmartLinkProps {
   children: ReactNode;
 }
 
-/** Router link for internal routes; a new-tab link for external URLs. */
+/** Router link for pages; a new-tab link for other websites and files. */
 const SmartLink = ({
   href,
   className = "text-link",
   children,
 }: SmartLinkProps) => {
-  if (!isExternal(href)) {
+  if (href.startsWith("mailto:")) {
+    return (
+      <a href={href} className={className}>
+        {children}
+      </a>
+    );
+  }
+  if (!isExternal(href) && !isFile(href)) {
     return (
       <Link to={href} className={className}>
         {children}
@@ -23,13 +30,12 @@ const SmartLink = ({
   }
   return (
     <a
-      href={href}
+      href={isFile(href) ? publicUrl(href) : href}
       className={className}
       target="_blank"
       rel="noopener noreferrer"
     >
       {children}
-      <span aria-hidden="true">&nbsp;↗</span>
       <span className="sr-only"> (opens in a new tab)</span>
     </a>
   );
