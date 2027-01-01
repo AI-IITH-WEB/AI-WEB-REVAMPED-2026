@@ -1,0 +1,369 @@
+[
+  {
+    "id": "btech-1",
+    "label": "B.Tech Year 1",
+    "title": "B.Tech, first year",
+    "courses": [
+      {
+        "code": "MA1110",
+        "name": "Calculus-I",
+        "credits": "1",
+        "segments": "1-2",
+        "slot": "B/A",
+        "venue": "LHC-06/LHC-13"
+      },
+      {
+        "code": "MA1220",
+        "name": "Calculus-II",
+        "credits": "1",
+        "segments": "3-4",
+        "slot": "B/A",
+        "venue": "LHC-06/LHC-13"
+      },
+      {
+        "code": "ID1063",
+        "name": "Introduction to Programming Theory",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "AN2",
+        "venue": "LHC-05",
+        "coordinator": "Dr. Rakesh Venkat"
+      },
+      {
+        "name": "Introduction to Programming Lab",
+        "segments": "1-6",
+        "venue": "LHC-05",
+        "coordinator": "Dr. N R Aravind"
+      },
+      {
+        "code": "CS1010",
+        "name": "Discrete Maths for Computer Science",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "C",
+        "venue": "LHC-04",
+        "coordinator": "Dr. Rogers Mathew"
+      },
+      {
+        "code": "AI1000",
+        "name": "Matrix Theory",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "D",
+        "venue": "LHC-01",
+        "coordinator": "Dr. Konda Reddy Mopuri"
+      },
+      {
+        "code": "AI1001",
+        "name": "Introduction to Modern AI",
+        "credits": "1",
+        "segments": "5-6",
+        "coordinator": "Dr. Ganesh Sambhaji Ghalme"
+      },
+      {
+        "code": "LA1760",
+        "name": "Communication Skills",
+        "credits": "2",
+        "segments": "3-6",
+        "slot": "G",
+        "venue": "LHC-04/LHC-06/LHC-13"
+      },
+      {
+        "code": "EP1108",
+        "name": "Modern Physics",
+        "credits": "2",
+        "segments": "3-6",
+        "slot": "A/B",
+        "venue": "LHC-06/LHC-14"
+      },
+      {
+        "code": "CY1010",
+        "name": "Environmental Chemistry",
+        "credits": "2",
+        "segments": "1-4",
+        "slot": "P/Q",
+        "venue": "LHC-04/LHC-05"
+      }
+    ]
+  },
+  {
+    "id": "btech-2",
+    "label": "B.Tech Year 2",
+    "title": "B.Tech, second year",
+    "courses": [
+      {
+        "code": "MA2150",
+        "name": "Introduction to Metric Spaces",
+        "credits": "1",
+        "segments": "5-6",
+        "slot": "D"
+      },
+      {
+        "code": "MA3060",
+        "name": "Numerical Analysis",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "A",
+        "venue": "LHC-02"
+      },
+      {
+        "code": "CS3550",
+        "name": "DBMS-I",
+        "credits": "1",
+        "segments": "3-4",
+        "slot": "R",
+        "venue": "LHC-04"
+      },
+      {
+        "code": "ID2230",
+        "name": "Data Structures & Applications",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "A",
+        "venue": "LHC-02"
+      },
+      {
+        "code": "EE1206",
+        "name": "Linear Systems and Signal Processing",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "E",
+        "venue": "LHC-04"
+      },
+      {
+        "code": "AI2000",
+        "name": "Foundations of ML",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "C",
+        "venue": "LHC-14",
+        "coordinator": "Dr. Soumya Jana"
+      },
+      {
+        "code": "AI2200",
+        "name": "Concentration Inequalities",
+        "credits": "1",
+        "segments": "1-2",
+        "slot": "Q",
+        "venue": "LHC-03",
+        "coordinator": "Dr. Karthik P N"
+      }
+    ]
+  },
+  {
+    "id": "btech-3",
+    "label": "B.Tech Year 3",
+    "title": "B.Tech, third year and mini projects",
+    "courses": [
+      {
+        "code": "AI3000",
+        "name": "Reinforcement Learning",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "S",
+        "venue": "LHC-03",
+        "coordinator": "Dr. Karthik P N"
+      },
+      {
+        "code": "AI4000",
+        "name": "Robotics",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "B",
+        "venue": "LHC-01",
+        "coordinator": "Dr. R.Prasanth Kumar"
+      },
+      {
+        "code": "AI3005",
+        "name": "Mini Project",
+        "segments": "1-6"
+      },
+      {
+        "code": "AI4005",
+        "name": "Mini Project",
+        "segments": "1-6"
+      }
+    ]
+  },
+  {
+    "id": "mtech",
+    "label": "M.Tech",
+    "title": "M.Tech courses and thesis",
+    "courses": [
+      {
+        "code": "AI5030",
+        "name": "Probability and Stochastic Processes",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "S",
+        "venue": "LHC-10",
+        "coordinator": "Dr. Pechetti Sasi Vinay"
+      },
+      {
+        "code": "AI5000",
+        "name": "Foundations of Machine Learning",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "C",
+        "venue": "LHC-14",
+        "coordinator": "Dr. Soumya Jana"
+      },
+      {
+        "code": "AI5110",
+        "name": "Linear Algebra and Applications",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "F",
+        "venue": "LHC-09",
+        "coordinator": "Dr. Phanindra Varma Jampana"
+      },
+      {
+        "code": "ID2230",
+        "name": "Data Structures and Algorithms",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "P",
+        "venue": "LHC-06",
+        "coordinator": "Dr. Subrahmanyam Kalyanasundaram",
+        "coInstructors": "Dr. Maunendra Sarkar"
+      },
+      {
+        "code": "CS6013",
+        "name": "Advanced Data Structures and Algorithms",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "G",
+        "venue": "LHC-03",
+        "coordinator": "Dr. Rameshwar Pratap Yadav"
+      },
+      {
+        "code": "AI6105",
+        "name": "Thesis Stage-I"
+      },
+      {
+        "code": "AI6205",
+        "name": "Thesis Stage-II",
+        "credits": "3",
+        "segments": "1-6"
+      },
+      {
+        "code": "AI6115",
+        "name": "Thesis Stage-I",
+        "credits": "3",
+        "segments": "1-6"
+      },
+      {
+        "code": "AI6215",
+        "name": "Thesis Stage-II",
+        "credits": "6 (3-yr MTech)",
+        "segments": "1-6"
+      },
+      {
+        "code": "AI6315",
+        "name": "Thesis Stage-III",
+        "credits": "12 (2-yr M.Tech)",
+        "segments": "1-6"
+      },
+      {
+        "code": "AI6415",
+        "name": "Thesis Stage-IV",
+        "credits": "9 (3-yr M.Tech)",
+        "segments": "1-6"
+      }
+    ]
+  },
+  {
+    "id": "electives",
+    "label": "Electives",
+    "title": "Electives",
+    "courses": [
+      {
+        "code": "CS5280",
+        "name": "Concurrency Control in Transactional Systems",
+        "credits": "3",
+        "segments": "1-6",
+        "venue": "CS-LH-02",
+        "coordinator": "Dr. Sathya Peri"
+      },
+      {
+        "code": "MA6100",
+        "name": "Mathematics behind machine learning",
+        "credits": "3",
+        "segments": "1-6",
+        "coordinator": "Dr. Challa Subrahmanya Sastry"
+      },
+      {
+        "code": "AI5040",
+        "name": "Game Theory and Mechanism Design",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "R",
+        "venue": "LHC-02",
+        "coordinator": "Dr. Ganesh Sambhaji Ghalme",
+        "coInstructors": "Dr. Gogulapati Sreedurga"
+      },
+      {
+        "code": "EE6307",
+        "name": "Speech Systems",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "C",
+        "venue": "EE-004",
+        "coordinator": "Dr. Sri Rama Murty Kodukula"
+      },
+      {
+        "code": "AI4403",
+        "name": "AI in Finance",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "S",
+        "coordinator": "Dr. Ganesh Sambhaji Ghalme",
+        "coInstructors": "Dr. Eswar and Prof Raju"
+      },
+      {
+        "code": "AI3403",
+        "name": "Multi-Agent Systems",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "Q",
+        "coordinator": "Dr. Venkatraman Renganathan"
+      },
+      {
+        "code": "CS6113",
+        "name": "Representation Learning",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "P",
+        "venue": "CS-LH-03",
+        "coordinator": "Dr. C Krishna Mohan"
+      },
+      {
+        "code": "CS5600",
+        "name": "Data Mining",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "F",
+        "venue": "CS-LH-03",
+        "coordinator": "Dr. Manish Singh"
+      },
+      {
+        "code": "CS5663",
+        "name": "AI for Databases",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "Q",
+        "venue": "CS-LH-03",
+        "coordinator": "Dr. Anupam Sanghi"
+      },
+      {
+        "code": "CS5903",
+        "name": "Distributed AI Training in a large-scale GPU cluster",
+        "credits": "3",
+        "segments": "1-6",
+        "slot": "S",
+        "venue": "CS-LH-03",
+        "coordinator": "Dr. Praveen Aravind Babu Tammana"
+      }
+    ]
+  }
+]

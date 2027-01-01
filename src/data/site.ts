@@ -46,8 +46,9 @@ export const navigation: NavItem[] = [
     sections: [
       { id: "programs-offered", title: "Programs offered" },
       { id: "curriculum", title: "Curriculum" },
+      { id: "timetable", title: "Timetable" },
       { id: "course-areas", title: "Course areas" },
-      { id: "resources", title: "Timetable and resources" },
+      { id: "resources", title: "Resources" },
     ],
   },
   {
@@ -114,6 +115,7 @@ export const legacyRedirects: Record<string, string> = {
   "/programs/index.html": "/programs",
   "/btech-curriculum": "/programs?curriculum=btech-2026#curriculum",
   "/mtech-curriculum": "/programs?curriculum=mtech-2yr#curriculum",
+  "/time-table": "/programs#timetable",
   "/phd-curriculum": "/programs?curriculum=phd-direct#curriculum",
   "/faculty": "/people#faculty",
   "/staff": "/people#staff",

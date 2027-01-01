@@ -53,6 +53,7 @@ src/hooks/ src/utils/
 | Staff                                  | `src/data/people.ts`                        |
 | Programs, course areas, resources      | `src/data/programs.ts`                      |
 | Curricula                              | `src/data/curricula.json`                   |
+| Timetable (every semester)             | `src/data/timetable.json`, `timetable.ts`   |
 | Committees and site maintainers        | `src/data/committees.ts`                    |
 | Phone, email, address, menus, old URLs | `src/data/site.ts`                          |
 | Colours                                | CSS variables at the top of `src/index.css` |

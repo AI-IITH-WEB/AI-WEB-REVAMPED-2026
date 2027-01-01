@@ -119,10 +119,6 @@ export const courseAreas: { title: string; courses: string[] }[] = [
 
 export const programResources: LinkItem[] = [
   {
-    label: "Timetable (Fall 2026)",
-    href: `${SITE_ORIGIN}/time-table/index.html`,
-  },
-  {
     label: "Course contents",
     href: `${SITE_ORIGIN}/courses-draft/index.html`,
   },

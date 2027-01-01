@@ -93,3 +93,25 @@ export interface Committee {
   convener?: string;
   members: { name: string; detail?: string; href?: string }[];
 }
+
+/** One row of the published timetable. Blank cells are left out. */
+export interface TimetableCourse {
+  code?: string;
+  name: string;
+  /** Text, because some entries carry a condition: "6 (3-yr MTech)". */
+  credits?: string;
+  /** Parts of the semester, 1 to 6: "1-2". */
+  segments?: string;
+  /** Slot letter, or alternatives: "B/A". */
+  slot?: string;
+  venue?: string;
+  coordinator?: string;
+  coInstructors?: string;
+}
+
+export interface TimetableGroup {
+  id: string;
+  label: string;
+  title: string;
+  courses: TimetableCourse[];
+}
